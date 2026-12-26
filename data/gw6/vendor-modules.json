@@ -5,33 +5,33 @@
     "header_magic": "VNDRBOOT",
     "header_version": 4,
     "page_size": 4096,
-    "ramdisk_size": 10786371,
+    "ramdisk_size": 10786898,
     "fragments": [
       {
         "name": "fragment-0",
-        "size": 2665083,
+        "size": 2658339,
         "offset": 0
       },
       {
         "name": "dlkm",
-        "size": 8121288,
-        "offset": 2665083
+        "size": 8128559,
+        "offset": 2658339
       }
     ],
     "compression": [
       "lz4-legacy"
     ],
-    "vendor_boot_sha256": "b30f1cd2150430a9569cef79817bd97a123f81fdfcbd4c8b4666423bc60719fd"
+    "vendor_boot_sha256": "0e65701296b35af55944816358abc8546ee4783965ee001c46779720270ad614"
   },
   "ramdisk_entries": 212,
   "cpio_trailers": 2,
   "module_count": 176,
   "signed_module_count": 0,
-  "kernel_release": "5.15.180-33003255-abR940XXS2CZF5",
+  "kernel_release": "5.15.180-33003255-abR960XXS2CZF5",
   "modules": [
     {
       "name": "lib/modules/abc.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -88,12 +88,18 @@
         "strncmp": "5a921311"
       },
       "crc_entry_count": 53,
+      "exports": [
+        "motto_send_bootcheck_info",
+        "sec_abc_get_enabled",
+        "sec_abc_send_event",
+        "sec_abc_wait_enabled"
+      ],
       "signed": false,
-      "sha256": "c46de7a8a75dc468a6c0363033159d615c38fe448da95a0e98dcb70a4c070f36"
+      "sha256": "4be8e68b13b2374ee78f0dd014dc6f6a9e6fba92c1c8b5721f40bc1ab5458267"
     },
     {
       "name": "lib/modules/abc_hub.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -130,12 +136,16 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 33,
+      "exports": [
+        "abc_hub_get_enabled",
+        "abc_hub_send_event"
+      ],
       "signed": false,
-      "sha256": "419da51a48e530570a854c240a77e7fa9556bd0ef7e1b3c3c500ed7925787a31"
+      "sha256": "1b3a0d12765cfe26289ec455502550f66e4059bfca9a58d0e836d4275b612c36"
     },
     {
       "name": "lib/modules/acpm-mfd-bus.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__ubsan_handle_cfi_check_fail_abort": "df7a4c69",
@@ -148,12 +158,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 9,
+      "exports": [],
       "signed": false,
-      "sha256": "39c75d5567bcf3c98e3dcd895f2dc48877ceae5c8d67a5d1a836398c4b434061"
+      "sha256": "44684d8aa5376e515021a7efc3cd4a5a36e681b2ff228d2d013f808c1b8f89bf"
     },
     {
       "name": "lib/modules/blk-sec-stats.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -208,12 +219,20 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 51,
+      "exports": [
+        "blk_sec_stat_account_exit",
+        "blk_sec_stat_account_init",
+        "blk_sec_stat_account_io_complete",
+        "blk_sec_stat_account_io_finish",
+        "blk_sec_stat_account_io_prepare",
+        "is_internal_disk"
+      ],
       "signed": false,
-      "sha256": "3b2fc51dc69802f8f9f04fea080164c39d85c712009376768cfb2fccc47df4c7"
+      "sha256": "6e89e120e34a1b74fd12bc92499fc0718ba075b7b510a833a2588ba2a8263ea8"
     },
     {
       "name": "lib/modules/clk_exynos.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -248,12 +267,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 31,
+      "exports": [],
       "signed": false,
-      "sha256": "5383f5574fe51766183d40b4ef679eae7ea1b1948f80abd041f73f9e4a8f4989"
+      "sha256": "fb0c9cabe30aa6181e99c17f3d5c5f42a79ceacd390a1ebb98444d982f1cd8cf"
     },
     {
       "name": "lib/modules/cmupmucal.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -347,12 +367,115 @@
         "__cfi_slowpath_diag": "4411a445"
       },
       "crc_entry_count": 90,
+      "exports": [
+        "cal_asv_get_grp",
+        "cal_asv_get_ids_info",
+        "cal_asv_get_tablever",
+        "cal_chub_cm55_reset_release",
+        "cal_chub_on",
+        "cal_chub_reset_assert",
+        "cal_chub_reset_release",
+        "cal_chub_reset_release_config",
+        "cal_clk_disable",
+        "cal_clk_enable",
+        "cal_clk_getrate",
+        "cal_clk_is_enabled",
+        "cal_clk_setrate",
+        "cal_cluster_disable",
+        "cal_cluster_enable",
+        "cal_cluster_req_emulation",
+        "cal_cluster_status",
+        "cal_cpu_disable",
+        "cal_cpu_enable",
+        "cal_cpu_status",
+        "cal_dfs_cached_get_rate",
+        "cal_dfs_get_asv_table",
+        "cal_dfs_get_bigturbo_max_freq",
+        "cal_dfs_get_boot_freq",
+        "cal_dfs_get_freq_volt_table",
+        "cal_dfs_get_lv_num",
+        "cal_dfs_get_max_freq",
+        "cal_dfs_get_min_freq",
+        "cal_dfs_get_rate",
+        "cal_dfs_get_rate_asv_table",
+        "cal_dfs_get_rate_table",
+        "cal_dfs_get_resume_freq",
+        "cal_dfs_set_rate",
+        "cal_dfs_set_rate_fast",
+        "cal_dfs_set_rate_restore",
+        "cal_dfs_set_rate_switch",
+        "cal_dfs_set_volt_margin",
+        "cal_dfs_update_rate",
+        "cal_gnss_active_clear",
+        "cal_gnss_init",
+        "cal_gnss_reset_assert",
+        "cal_gnss_reset_release",
+        "cal_gnss_reset_req_clear",
+        "cal_gnss_status",
+        "cal_is_lastcore_detecting",
+        "cal_pd_control",
+        "cal_pd_set_first_on",
+        "cal_pd_set_smc_id",
+        "cal_pd_status",
+        "cal_pll_mmc_check",
+        "cal_pll_mmc_set_ssc",
+        "cal_pm_earlywakeup",
+        "cal_pm_enter",
+        "cal_pm_exit",
+        "cal_qch_init",
+        "cal_register_pd_lookup_cmu_id",
+        "cal_watch_version",
+        "cmucal_dbg_set_cmu_aud_base",
+        "cmucal_dbg_set_cmu_cpucl0_base",
+        "cmucal_dbg_set_cmu_cpucl1_base",
+        "cmucal_dbg_set_cmu_cpucl2_base",
+        "cmucal_dbg_set_cmu_dsu_base",
+        "cmucal_dbg_set_cmu_nocl0_base",
+        "cmucal_dbg_set_cmu_peris_base",
+        "cmucal_dbg_set_cmu_top_base",
+        "cmucal_get_id",
+        "cmucal_get_id_by_addr",
+        "cmucal_get_list_size",
+        "cmucal_get_node",
+        "cmucal_get_sfr_node",
+        "exynos_acpm_set_device",
+        "exynos_acpm_set_fast_switch",
+        "exynos_acpm_set_init_freq",
+        "exynos_acpm_set_rate",
+        "exynos_cal_pd_bcm_sync",
+        "exynos_cal_pd_bts_sync",
+        "exynos_cal_pd_sci_sync",
+        "fvmap_get_freq_volt_table",
+        "fvmap_get_voltage_table",
+        "fvmap_init",
+        "id_get_asb_ver",
+        "id_get_product_line",
+        "lpd_sram_power_control",
+        "pll_find_table",
+        "pll_get_info",
+        "pll_get_locktime",
+        "pmucal_cpu_cluster_enable",
+        "ra_compare_clk_list",
+        "ra_get_parent",
+        "ra_init",
+        "ra_recalc_rate",
+        "ra_select_switch_pll",
+        "ra_set_clk_by_seq",
+        "ra_set_clk_by_type",
+        "ra_set_list_disable",
+        "ra_set_list_enable",
+        "ra_set_pll_ops",
+        "ra_set_rate",
+        "ra_set_rate_switch",
+        "vclk_debug_clk_get_rate",
+        "vclk_debug_init"
+      ],
       "signed": false,
-      "sha256": "1feaf2d4bab3b84b76fcf3619ba60eae0b11d9b559aec37e840f3bbe9ed18af4"
+      "sha256": "c21cff6e5e08de778c7798cb78eaf1524a9d752f846e02a794074980e3ccf3c5"
     },
     {
       "name": "lib/modules/common_muic.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -374,12 +497,40 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 18,
+      "exports": [
+        "get_afc_mode",
+        "get_pdic_info",
+        "get_switch_sel",
+        "get_uart_sel",
+        "muic_afc_get_request_cause",
+        "muic_afc_get_voltage",
+        "muic_afc_request_cause_clear",
+        "muic_afc_request_voltage",
+        "muic_afc_set_voltage",
+        "muic_hv_charger_disable",
+        "muic_hv_charger_init",
+        "muic_is_enable_afc_request",
+        "muic_notifier_attach_attached_dev",
+        "muic_notifier_detach_attached_dev",
+        "muic_notifier_logically_attach_attached_dev",
+        "muic_notifier_logically_detach_attached_dev",
+        "muic_notifier_register",
+        "muic_notifier_set_new_noti",
+        "muic_notifier_unregister",
+        "muic_pdata",
+        "muic_pdic_notifier_attach_attached_dev",
+        "muic_pdic_notifier_detach_attached_dev",
+        "muic_send_dock_intent",
+        "muic_send_lcd_on_uevent",
+        "muic_set_hiccup_mode",
+        "switch_device"
+      ],
       "signed": false,
-      "sha256": "693c9541fd77ecde8958d9deeee364fb58ab4af705172ea4d7777217b02c9a30"
+      "sha256": "9eb82cbf29cca67328e5a178b781b6f206654bf0a7443645c4c60b96c5e33181"
     },
     {
       "name": "lib/modules/cps4019-charger.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -487,12 +638,21 @@
         "mutex_lock": "d5977bfb"
       },
       "crc_entry_count": 104,
+      "exports": [
+        "cps4019_get_adc",
+        "cps4019_reg_bulk_read",
+        "cps4019_reg_bulk_write",
+        "cps4019_reg_read",
+        "cps4019_reg_update",
+        "cps4019_reg_write",
+        "cps4019_startup_init"
+      ],
       "signed": false,
-      "sha256": "f9cfa2ccaf21b9303f89d891ab186c39113a99be48745aaec089412095696b3b"
+      "sha256": "5c64d35c93c06dc0caaf05306f6edcdaa8907a885d3c437946f67a28cdc474cd"
     },
     {
       "name": "lib/modules/debug-snapshot-debug-kinfo.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -510,12 +670,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 14,
+      "exports": [],
       "signed": false,
-      "sha256": "4defcac2643dd014960eecfe95a25d03f3723227a77fabe9b8824d98dc6e293d"
+      "sha256": "d2844a921b936b7ab69824eecdaaa30b17536520b1e2b12bb7beadc40c194742"
     },
     {
       "name": "lib/modules/debug-snapshot-qd.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -547,12 +708,16 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 28,
+      "exports": [
+        "dbg_snapshot_qd_add_region",
+        "dbg_snapshot_qd_enable"
+      ],
       "signed": false,
-      "sha256": "50a3fd6d9f97e41b765364d8439fcdf02bcc16231b1e9a89ccd22b1b56e2807c"
+      "sha256": "377fb50e12240227723b0641250ed59a0580c487af3e170ebf1cfed710f1e514"
     },
     {
       "name": "lib/modules/debug-snapshot-sfrdump.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -583,12 +748,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 27,
+      "exports": [],
       "signed": false,
-      "sha256": "b21ff985c9cc3858c3c66d03600bc46b160551ed60035d4601fb34c25e0138f8"
+      "sha256": "93403e1383d09f8c69237a9bf5f024db9379f8e3e5af6862d9a936f26eea1516"
     },
     {
       "name": "lib/modules/dma-buf-container.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -613,12 +779,19 @@
         "dma_buf_put": "70f17f4d"
       },
       "crc_entry_count": 21,
+      "exports": [
+        "dma_buf_get_any",
+        "dmabuf_container_get_buffer",
+        "dmabuf_container_get_count",
+        "dmabuf_container_get_mask",
+        "dmabuf_container_set_mask"
+      ],
       "signed": false,
-      "sha256": "88df5b3fd7bb2c34bdaf94b1660f6eb59745bf6350f2109a3e29073d27bb2254"
+      "sha256": "d048c3c88196a6858359c20d05aa28fb8496b243b5565afac18c3b5840f3585e"
     },
     {
       "name": "lib/modules/dpu.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -831,12 +1004,23 @@
         "console_trylock": "40d04664"
       },
       "crc_entry_count": 209,
+      "exports": [
+        "decon_drvdata",
+        "decon_mmap",
+        "decon_pan_display",
+        "decon_set_par",
+        "decon_setcolreg",
+        "dsim_drvdata",
+        "panel_drvdata",
+        "register_lcd_status_notifier",
+        "unregister_lcd_status_notifier"
+      ],
       "signed": false,
-      "sha256": "2c6cfad97829038878bec6837f41c9bda855546c8068e357044130e1e8468b28"
+      "sha256": "47053725978cd88de866b2818685c674cb3faf1911cc9c3fd5bccad07de4baf0"
     },
     {
       "name": "lib/modules/dss.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memmove": "5a9f1d63",
@@ -967,12 +1151,229 @@
         "_dev_err": "8b29f9de"
       },
       "crc_entry_count": 127,
+      "exports": [
+        "cache_flush_all",
+        "dbg_snapshot_acpm",
+        "dbg_snapshot_add_bl_item_info",
+        "dbg_snapshot_clk",
+        "dbg_snapshot_cpuidle",
+        "dbg_snapshot_dm",
+        "dbg_snapshot_do_dpm",
+        "dbg_snapshot_do_dpm_policy",
+        "dbg_snapshot_ecc_dump",
+        "dbg_snapshot_expire_watchdog",
+        "dbg_snapshot_expire_watchdog_safely",
+        "dbg_snapshot_expire_watchdog_timeout",
+        "dbg_snapshot_expire_watchdog_timeout_safely",
+        "dbg_snapshot_freq",
+        "dbg_snapshot_get_debug_test_buffer_addr",
+        "dbg_snapshot_get_dpm_none_dump_mode",
+        "dbg_snapshot_get_dpm_status",
+        "dbg_snapshot_get_enable",
+        "dbg_snapshot_get_freq_idx",
+        "dbg_snapshot_get_freq_name",
+        "dbg_snapshot_get_header_paddr",
+        "dbg_snapshot_get_header_vaddr",
+        "dbg_snapshot_get_item_by_index",
+        "dbg_snapshot_get_item_enable",
+        "dbg_snapshot_get_item_paddr",
+        "dbg_snapshot_get_item_size",
+        "dbg_snapshot_get_item_vaddr",
+        "dbg_snapshot_get_log_item",
+        "dbg_snapshot_get_num_items",
+        "dbg_snapshot_get_sjtag_status",
+        "dbg_snapshot_get_val64_offset",
+        "dbg_snapshot_get_val_offset",
+        "dbg_snapshot_get_version",
+        "dbg_snapshot_is_minized_kevents",
+        "dbg_snapshot_is_scratch",
+        "dbg_snapshot_kick_watchdog",
+        "dbg_snapshot_log_get_item_by_index",
+        "dbg_snapshot_log_get_num_items",
+        "dbg_snapshot_pmu",
+        "dbg_snapshot_printk",
+        "dbg_snapshot_register_debug_ops",
+        "dbg_snapshot_register_wdt_ops",
+        "dbg_snapshot_regulator",
+        "dbg_snapshot_scratch_clear",
+        "dbg_snapshot_set_debug_test_buffer_addr",
+        "dbg_snapshot_set_dpm_none_dump_mode",
+        "dbg_snapshot_set_item_enable",
+        "dbg_snapshot_set_qd_entry",
+        "dbg_snapshot_set_str_offset",
+        "dbg_snapshot_set_val64_offset",
+        "dbg_snapshot_set_val_offset",
+        "dbg_snapshot_start_watchdog",
+        "dbg_snapshot_thermal",
+        "dss_dpm",
+        "dss_get_acpm_log_by_idx",
+        "dss_get_acpm_log_iter",
+        "dss_get_clk_log_by_idx",
+        "dss_get_clk_log_iter",
+        "dss_get_cpuidle_log_by_cpu_iter",
+        "dss_get_cpuidle_log_by_idx",
+        "dss_get_dm_log_by_idx",
+        "dss_get_dm_log_iter",
+        "dss_get_first_acpm_log",
+        "dss_get_first_acpm_log_idx",
+        "dss_get_first_clk_log",
+        "dss_get_first_clk_log_idx",
+        "dss_get_first_cpuidle_log",
+        "dss_get_first_cpuidle_log_idx",
+        "dss_get_first_dm_log",
+        "dss_get_first_dm_log_idx",
+        "dss_get_first_freq_log",
+        "dss_get_first_freq_log_idx",
+        "dss_get_first_hrtimer_log",
+        "dss_get_first_hrtimer_log_idx",
+        "dss_get_first_irq_log",
+        "dss_get_first_irq_log_idx",
+        "dss_get_first_pmu_log",
+        "dss_get_first_pmu_log_idx",
+        "dss_get_first_print_log",
+        "dss_get_first_print_log_idx",
+        "dss_get_first_reg_log",
+        "dss_get_first_reg_log_idx",
+        "dss_get_first_regulator_log",
+        "dss_get_first_regulator_log_idx",
+        "dss_get_first_suspend_log",
+        "dss_get_first_suspend_log_idx",
+        "dss_get_first_task_log",
+        "dss_get_first_task_log_idx",
+        "dss_get_first_thermal_log",
+        "dss_get_first_thermal_log_idx",
+        "dss_get_first_work_log",
+        "dss_get_first_work_log_idx",
+        "dss_get_freq_log_by_cpu_iter",
+        "dss_get_freq_log_by_idx",
+        "dss_get_hrtimer_log_by_cpu_iter",
+        "dss_get_hrtimer_log_by_idx",
+        "dss_get_irq_log_by_cpu_iter",
+        "dss_get_irq_log_by_idx",
+        "dss_get_last_acpm_log",
+        "dss_get_last_acpm_log_idx",
+        "dss_get_last_clk_log",
+        "dss_get_last_clk_log_idx",
+        "dss_get_last_cpuidle_log",
+        "dss_get_last_cpuidle_log_idx",
+        "dss_get_last_dm_log",
+        "dss_get_last_dm_log_idx",
+        "dss_get_last_freq_log",
+        "dss_get_last_freq_log_idx",
+        "dss_get_last_hrtimer_log",
+        "dss_get_last_hrtimer_log_idx",
+        "dss_get_last_irq_log",
+        "dss_get_last_irq_log_idx",
+        "dss_get_last_paddr_acpm_log",
+        "dss_get_last_paddr_clk_log",
+        "dss_get_last_paddr_cpuidle_log",
+        "dss_get_last_paddr_dm_log",
+        "dss_get_last_paddr_freq_log",
+        "dss_get_last_paddr_hrtimer_log",
+        "dss_get_last_paddr_irq_log",
+        "dss_get_last_paddr_pmu_log",
+        "dss_get_last_paddr_print_log",
+        "dss_get_last_paddr_reg_log",
+        "dss_get_last_paddr_regulator_log",
+        "dss_get_last_paddr_suspend_log",
+        "dss_get_last_paddr_task_log",
+        "dss_get_last_paddr_thermal_log",
+        "dss_get_last_paddr_work_log",
+        "dss_get_last_pmu_log",
+        "dss_get_last_pmu_log_idx",
+        "dss_get_last_print_log",
+        "dss_get_last_print_log_idx",
+        "dss_get_last_reg_log",
+        "dss_get_last_reg_log_idx",
+        "dss_get_last_regulator_log",
+        "dss_get_last_regulator_log_idx",
+        "dss_get_last_suspend_log",
+        "dss_get_last_suspend_log_idx",
+        "dss_get_last_task_log",
+        "dss_get_last_task_log_idx",
+        "dss_get_last_thermal_log",
+        "dss_get_last_thermal_log_idx",
+        "dss_get_last_work_log",
+        "dss_get_last_work_log_idx",
+        "dss_get_len_acpm_log",
+        "dss_get_len_clk_log",
+        "dss_get_len_cpuidle_log",
+        "dss_get_len_cpuidle_log_by_cpu",
+        "dss_get_len_dm_log",
+        "dss_get_len_freq_log",
+        "dss_get_len_freq_log_by_cpu",
+        "dss_get_len_hrtimer_log",
+        "dss_get_len_hrtimer_log_by_cpu",
+        "dss_get_len_irq_log",
+        "dss_get_len_irq_log_by_cpu",
+        "dss_get_len_pmu_log",
+        "dss_get_len_print_log",
+        "dss_get_len_reg_log",
+        "dss_get_len_reg_log_by_cpu",
+        "dss_get_len_regulator_log",
+        "dss_get_len_suspend_log",
+        "dss_get_len_task_log",
+        "dss_get_len_task_log_by_cpu",
+        "dss_get_len_thermal_log",
+        "dss_get_len_work_log",
+        "dss_get_len_work_log_by_cpu",
+        "dss_get_pmu_log_by_idx",
+        "dss_get_pmu_log_iter",
+        "dss_get_print_log_by_idx",
+        "dss_get_print_log_iter",
+        "dss_get_reg_log_by_cpu_iter",
+        "dss_get_reg_log_by_idx",
+        "dss_get_regulator_log_by_idx",
+        "dss_get_regulator_log_iter",
+        "dss_get_sizeof_acpm_log",
+        "dss_get_sizeof_clk_log",
+        "dss_get_sizeof_cpuidle_log",
+        "dss_get_sizeof_dm_log",
+        "dss_get_sizeof_freq_log",
+        "dss_get_sizeof_hrtimer_log",
+        "dss_get_sizeof_irq_log",
+        "dss_get_sizeof_pmu_log",
+        "dss_get_sizeof_print_log",
+        "dss_get_sizeof_reg_log",
+        "dss_get_sizeof_regulator_log",
+        "dss_get_sizeof_suspend_log",
+        "dss_get_sizeof_task_log",
+        "dss_get_sizeof_thermal_log",
+        "dss_get_sizeof_work_log",
+        "dss_get_suspend_log_by_idx",
+        "dss_get_suspend_log_iter",
+        "dss_get_task_log_by_cpu_iter",
+        "dss_get_task_log_by_idx",
+        "dss_get_thermal_log_by_idx",
+        "dss_get_thermal_log_iter",
+        "dss_get_vaddr_acpm_log",
+        "dss_get_vaddr_clk_log",
+        "dss_get_vaddr_cpuidle_log_by_cpu",
+        "dss_get_vaddr_dm_log",
+        "dss_get_vaddr_freq_log_by_cpu",
+        "dss_get_vaddr_hrtimer_log_by_cpu",
+        "dss_get_vaddr_irq_log_by_cpu",
+        "dss_get_vaddr_pmu_log",
+        "dss_get_vaddr_print_log",
+        "dss_get_vaddr_reg_log_by_cpu",
+        "dss_get_vaddr_regulator_log",
+        "dss_get_vaddr_suspend_log",
+        "dss_get_vaddr_task_log_by_cpu",
+        "dss_get_vaddr_thermal_log",
+        "dss_get_vaddr_work_log_by_cpu",
+        "dss_get_work_log_by_cpu_iter",
+        "dss_get_work_log_by_idx",
+        "last_kmsg",
+        "last_kmsg_size",
+        "register_dump_one_task_notifier",
+        "register_hook_bootstat"
+      ],
       "signed": false,
-      "sha256": "37f979786387c5edd9c6d740e5fe5115ad11b55ddfbf4d803a9bf0c8248f38a8"
+      "sha256": "f41cd46109e811a5d87ea3ab718d0274ff383f1624381d5d99e798c828c61280"
     },
     {
       "name": "lib/modules/dw_mmc-exynos-fmp.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -986,12 +1387,18 @@
         "is_fmp_fips_op": "52199f64"
       },
       "crc_entry_count": 10,
+      "exports": [
+        "fmp_mmc_crypt_cfg",
+        "fmp_mmc_crypt_clear",
+        "fmp_mmc_init_crypt",
+        "fmp_mmc_sec_cfg"
+      ],
       "signed": false,
-      "sha256": "711bdc00825e7cd716f543a378b7d14ffb29a29ac45635ec401a322f1ad24533"
+      "sha256": "837e1aed568b9c3f446ac8c43760660ca8aa7d49659ac755a84fec4cd6918c4a"
     },
     {
       "name": "lib/modules/dw_mmc-exynos-sec.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -1070,12 +1477,13 @@
         "_dev_err": "8b29f9de"
       },
       "crc_entry_count": 75,
+      "exports": [],
       "signed": false,
-      "sha256": "71ae80574ac33aa626298a565d5272d79d33b1715059d47563dfc1558864b72d"
+      "sha256": "94d198a9636b026e3c337dfc9dfc24f69c1429378aba2b291c2fe6dad56e6123"
     },
     {
       "name": "lib/modules/dw_mmc-pltfm.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__ubsan_handle_cfi_check_fail_abort": "df7a4c69",
@@ -1094,12 +1502,17 @@
         "platform_get_irq": "67f7d40f"
       },
       "crc_entry_count": 15,
+      "exports": [
+        "dw_mci_pltfm_pmops",
+        "dw_mci_pltfm_register",
+        "dw_mci_pltfm_remove"
+      ],
       "signed": false,
-      "sha256": "6ac18d28232c52ec4f4ed96742b7f8b67f8b4871ce1dffd6460b8d5ccb3eb601"
+      "sha256": "33e13e1d160e8577aaf1dbbdb1e8faf858a66ce4a77bf34d2a5b525174ce0dfa"
     },
     {
       "name": "lib/modules/dw_mmc.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -1224,12 +1637,18 @@
         "__cfi_slowpath_diag": "4411a445"
       },
       "crc_entry_count": 121,
+      "exports": [
+        "dw_mci_probe",
+        "dw_mci_remove",
+        "dw_mci_runtime_resume",
+        "dw_mci_runtime_suspend"
+      ],
       "signed": false,
-      "sha256": "7a4e10c4a0427a7d63dd2da0e83c6ebfc9e0a3bfeb1d497aa279c63bef83466a"
+      "sha256": "b360540d1e6f844f68731cd0949f06df315b0928818258601305c4d7830b9f59"
     },
     {
       "name": "lib/modules/dwc3-exynos-usb.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -1346,12 +1765,30 @@
         "clk_get_rate": "556e4390"
       },
       "crc_entry_count": 113,
+      "exports": [
+        "dwc3_exynos_id_event",
+        "dwc3_exynos_phy_enable",
+        "dwc3_exynos_rsw_available",
+        "dwc3_exynos_rsw_setup",
+        "dwc3_exynos_rsw_start",
+        "dwc3_exynos_vbus_event",
+        "dwc3_otg_get_link_state",
+        "dwc3_otg_is_usb_ready",
+        "dwc3_otg_phy_tune",
+        "dwc3_otg_run_sm",
+        "dwc3_usb_maximum_speed_control",
+        "exynos_usb_recovery_reconn",
+        "usb3_portsc",
+        "usb_dr_role_control",
+        "usb_power_notify_control",
+        "xhci_pre_alloc"
+      ],
       "signed": false,
-      "sha256": "a11bb183b0c76866b6acf499df20a05518da8982bbd118033bd8d21e06d32f96"
+      "sha256": "f51f18432a21ae0a543f6ee3c33024df1a8bd1ba8464640454ab38b67666cfd5"
     },
     {
       "name": "lib/modules/ect_parser.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memstart_addr": "9688de8b",
@@ -1381,12 +1818,28 @@
         "strncmp": "5a921311"
       },
       "crc_entry_count": 26,
+      "exports": [
+        "ect_ap_thermal_get_function",
+        "ect_asv_get_domain",
+        "ect_dvfs_get_domain",
+        "ect_gen_param_get_table",
+        "ect_get_block",
+        "ect_margin_get_domain",
+        "ect_mif_thermal_get_level",
+        "ect_minlock_get_domain",
+        "ect_parse_binary_header",
+        "ect_pidtm_get_block",
+        "ect_pll_get_pll",
+        "ect_rcc_get_domain",
+        "ect_timing_param_get_key",
+        "ect_timing_param_get_size"
+      ],
       "signed": false,
-      "sha256": "07f147e04ad4d9e3e9813dca61e8e8dae6769e6e2562e3cc31d5b6b0963e0866"
+      "sha256": "8634ff298b3e2e3268ad917d2a796478f0def7b281a8790fc4caa40a3fb4fb86"
     },
     {
       "name": "lib/modules/ems.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -1612,12 +2065,36 @@
         "trace_event_reg": "8353b76d"
       },
       "crc_entry_count": 222,
+      "exports": [
+        "__emstune_add_request",
+        "ecs_request",
+        "ecs_request_register",
+        "ecs_request_unregister",
+        "emstune_boost",
+        "emstune_cpu_dsu_table_index",
+        "emstune_get_cur_level",
+        "emstune_get_cur_mode",
+        "emstune_register_notifier",
+        "emstune_remove_request",
+        "emstune_unregister_notifier",
+        "emstune_update_request",
+        "et_freq_to_spower",
+        "et_init_dsu_table",
+        "et_register_dsu_constraint",
+        "fv_get_exit_latency",
+        "fv_get_residency",
+        "halo_register_periodic_irq",
+        "halo_unregister_periodic_irq",
+        "halo_update_periodic_irq",
+        "sysbusy_register_notifier",
+        "sysbusy_unregister_notifier"
+      ],
       "signed": false,
-      "sha256": "563186b40d24fb327345bbe2ca91f9a35eae3de18ce27f7732a37e8cab7806b4"
+      "sha256": "2b2f72d3d61b74d8d144aeebe7399c12edb35b9d76fecc1a20a5c3fa8ccba1e7"
     },
     {
       "name": "lib/modules/exynos-acme.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -1736,12 +2213,15 @@
         "trace_event_reg": "8353b76d"
       },
       "crc_entry_count": 115,
+      "exports": [
+        "sec_bootstat_get_cpuinfo"
+      ],
       "signed": false,
-      "sha256": "f25d26f309fe2c235f25397c4521d7a2437ec1c3d8fde12dc1270775ffa7d40d"
+      "sha256": "4b4dcaf83e8c9f3fc445f993ce0742b150870f6a1a238b24fa2f0c8df6d9be46"
     },
     {
       "name": "lib/modules/exynos-adv-tracer-s2d.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -1768,12 +2248,17 @@
         "_dev_err": "8b29f9de"
       },
       "crc_entry_count": 23,
+      "exports": [
+        "adv_tracer_s2d_arraydump",
+        "adv_tracer_s2d_get_enable",
+        "adv_tracer_s2d_set_enable"
+      ],
       "signed": false,
-      "sha256": "341e1c27e862e4cbc7ff8d4616b4105cdb1e2b06945ba53535aa51078b507af6"
+      "sha256": "2baebf2d9d146b0eaf487d65d25c13c66a0825f7e9bbb8f575894f23e62011f4"
     },
     {
       "name": "lib/modules/exynos-adv-tracer.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -1805,12 +2290,24 @@
         "wait_for_completion_interruptible_timeout": "f02aa937"
       },
       "crc_entry_count": 28,
+      "exports": [
+        "adv_tracer_ipc_get_channel",
+        "adv_tracer_ipc_get_channel_cmd",
+        "adv_tracer_ipc_ramhold_ctrl",
+        "adv_tracer_ipc_release_channel",
+        "adv_tracer_ipc_release_channel_by_name",
+        "adv_tracer_ipc_request_channel",
+        "adv_tracer_ipc_send_data",
+        "adv_tracer_ipc_send_data_async",
+        "adv_tracer_ipc_send_data_polling",
+        "adv_tracer_ipc_send_data_polling_timeout"
+      ],
       "signed": false,
-      "sha256": "47adf43a6bf8791a54e7af6d8634bbc3cd71b7502b5bfb6708f82e391195591e"
+      "sha256": "1f788762ef3d71d254063bba9af5f2e8c77240723209f5d8fb4020e565c7756f"
     },
     {
       "name": "lib/modules/exynos-bts.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -1856,12 +2353,20 @@
         "strcmp": "e2d5255a"
       },
       "crc_entry_count": 42,
+      "exports": [
+        "bts_add_scenario",
+        "bts_change_mo",
+        "bts_del_scenario",
+        "bts_get_bwindex",
+        "bts_get_scenindex",
+        "bts_update_bw"
+      ],
       "signed": false,
-      "sha256": "ef468a1f3eeb5bbff1c79c58e29ec47a0afde3cb8065a21002347146ce4de017"
+      "sha256": "fec14454d8d853913e2707b8ffb029934b3825b05d3a0efdb029e6574db99223"
     },
     {
       "name": "lib/modules/exynos-btsops5515.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "kmalloc_caches": "7628175a",
@@ -1869,12 +2374,15 @@
         "kmem_cache_alloc_trace": "0dba2ad0"
       },
       "crc_entry_count": 4,
+      "exports": [
+        "register_btsops"
+      ],
       "signed": false,
-      "sha256": "df3e52e4106942cd092a7ebf6625d6ddada046a0764b600aa34a3a6c8c911e46"
+      "sha256": "83eeb4d31c33c74d481fae9e08b44325d1db84c280931fad0543c4b62673e131"
     },
     {
       "name": "lib/modules/exynos-chipid_v2.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -1898,12 +2406,15 @@
         "of_find_matching_node_and_match": "c7120177"
       },
       "crc_entry_count": 20,
+      "exports": [
+        "exynos_soc_info"
+      ],
       "signed": false,
-      "sha256": "eae58623b98e6c0bd0b2c8fcbedb99527aff4fcf9dd0931a07e73705cf5ae43f"
+      "sha256": "0ce111c96fa16cb76d8c034e370a93cc9baad083239b3e335dbc83484bd8b700"
     },
     {
       "name": "lib/modules/exynos-cm.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -1935,12 +2446,13 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 28,
+      "exports": [],
       "signed": false,
-      "sha256": "964463ceca74e5a04e045346d42908d2c814c183dac1182dc9c19dd0b10a41b3"
+      "sha256": "232de02d3a3e4625c930729830c3c36b03cd80acfaa845e3eaaeff507967a6f8"
     },
     {
       "name": "lib/modules/exynos-coresight.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -1975,12 +2487,15 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 31,
+      "exports": [
+        "exynos_cs_stop_cpus"
+      ],
       "signed": false,
-      "sha256": "1fb294231f6543ed8b86b937c6159381174db51b8b2dcabfb7a73da5900762db"
+      "sha256": "ead0e530e387d64f3df9b26ed5907394efcfc2db0526fe8c69ff5c95fd90af88"
     },
     {
       "name": "lib/modules/exynos-cpuhp.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2011,12 +2526,17 @@
         "mutex_lock": "d5977bfb"
       },
       "crc_entry_count": 27,
+      "exports": [
+        "exynos_cpuhp_add_request",
+        "exynos_cpuhp_remove_request",
+        "exynos_cpuhp_update_request"
+      ],
       "signed": false,
-      "sha256": "4c3ae21930bbb028f8406c664c0e29fad5fb23ff4e28085590ac72ccef17aa4a"
+      "sha256": "bcdd5aaa8fdf97bae3a06c013b24cca9a4332e2afec559ce50ddf4dd40a5111e"
     },
     {
       "name": "lib/modules/exynos-cpupm.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2108,12 +2628,21 @@
         "_raw_write_lock_irqsave": "5021bd81"
       },
       "crc_entry_count": 88,
+      "exports": [
+        "disable_power_mode",
+        "enable_power_mode",
+        "exynos_cpupm_notifier_register",
+        "exynos_get_idle_ip_index",
+        "exynos_update_ip_idle_status",
+        "update_idle_allowed_mask",
+        "update_pm_allowed_mask"
+      ],
       "signed": false,
-      "sha256": "151de2cf52ee23cc38336e625e9f33799b279457f6f06d929b7d958a6366efcf"
+      "sha256": "da6ceb8c62a90c21072b93776114092d12be347ac15bdee4adf2bd06e10edc30"
     },
     {
       "name": "lib/modules/exynos-debug-test.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -2186,12 +2715,13 @@
         "_dev_info": "f948296e"
       },
       "crc_entry_count": 69,
+      "exports": [],
       "signed": false,
-      "sha256": "9c9c77781c0804b6d8b0851ccce79bcdde6fb1e23b5f5ebbe5e0fd3a9d7a2d83"
+      "sha256": "5802ec6c4e083b9f553609f30c041badd5fa3e6cf1a90132d113f01805d2184c"
     },
     {
       "name": "lib/modules/exynos-dm.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2250,12 +2780,23 @@
         "mutex_lock": "d5977bfb"
       },
       "crc_entry_count": 55,
+      "exports": [
+        "DM_CALL",
+        "exynos_dm_change_freq_table",
+        "exynos_dm_data_init",
+        "exynos_dm_dynamic_disable",
+        "exynos_dm_fast_switch_notifier_register",
+        "policy_update_call_to_DM",
+        "register_exynos_dm_constraint_table",
+        "register_exynos_dm_freq_scaler",
+        "unregister_exynos_dm_freq_scaler"
+      ],
       "signed": false,
-      "sha256": "d8aa9b4df79e9ab771a705cc94c8396e40eeaacb1ac72096969ca930afa777df"
+      "sha256": "5599a630b7fa8b670316a21377987d4718e52e0308352fe2e564e1ee6a61caea"
     },
     {
       "name": "lib/modules/exynos-ecc-handler.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2299,12 +2840,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 40,
+      "exports": [],
       "signed": false,
-      "sha256": "7af7221b9c30506d7eeb8beb3cf6754b72827c63b5f0ae924752da3b57954139"
+      "sha256": "0d14b2ce7ac0e6db40967d04cd76b1ac429631597ccf793d6cc8d244a55ceed7"
     },
     {
       "name": "lib/modules/exynos-flexpmu-dbg.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2333,12 +2875,25 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 25,
+      "exports": [
+        "acpm_get_apsocdn_count",
+        "acpm_get_dsu_cpd",
+        "acpm_get_early_wakeup_count",
+        "acpm_get_mif_request",
+        "acpm_get_mifdn_count",
+        "acpm_noti_dsu_cpd",
+        "acpm_print_mif_request",
+        "exynos_flexpmu_dbg_clr_wakeup_req",
+        "exynos_flexpmu_dbg_resume_apm_req",
+        "exynos_flexpmu_dbg_set_sleep_req",
+        "exynos_flexpmu_dbg_suspend_apm_req"
+      ],
       "signed": false,
-      "sha256": "d1411024d041d3b5ce299c20aeb31ef7d034d233a8d255bc852861c3149189d7"
+      "sha256": "d0bd9a48fcfb57d12d68659e4f843b13b3547230cb70268084dddf8bc185c7ad"
     },
     {
       "name": "lib/modules/exynos-itmon.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2410,12 +2965,20 @@
         "_dev_err": "8b29f9de"
       },
       "crc_entry_count": 68,
+      "exports": [
+        "itmon_enable",
+        "itmon_enable_by_name",
+        "itmon_notifier_chain_register",
+        "itmon_pd_sync",
+        "itmon_print_history",
+        "itmon_set_nodepolicy_by_name"
+      ],
       "signed": false,
-      "sha256": "1ceed7da0930f56910a78c3ddb7a5316929b993b65d5415464ef34ec10bbc287"
+      "sha256": "14f721deadf261329f66d89b4dab02e3b2bd9d8585af2b3eb9ca60054167afc0"
     },
     {
       "name": "lib/modules/exynos-pd-dbg.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -2447,12 +3010,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 28,
+      "exports": [],
       "signed": false,
-      "sha256": "60def60477ee8de48eb0b32169b7f69640d56b19675e695e6ed2c9a310b45e8c"
+      "sha256": "f45f4a1218cac49de7465f729117c58d5ded995561a7e934d0950effa2035b8f"
     },
     {
       "name": "lib/modules/exynos-pd.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2502,12 +3066,18 @@
         "of_find_compatible_node": "5fd6b145"
       },
       "crc_entry_count": 46,
+      "exports": [
+        "exynos_pd_booton_rel",
+        "exynos_pd_lookup_cmu_id",
+        "exynos_pd_lookup_name",
+        "exynos_pd_status"
+      ],
       "signed": false,
-      "sha256": "f9ca72fe1066e7c7c7c7e3d6da412c931ec07bd543de077aa11483007848e172"
+      "sha256": "6df5c5f6a603ffe0a852cdb32b2f6af5489d658f5d427a85929da857881b6527"
     },
     {
       "name": "lib/modules/exynos-pd_el3.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2515,12 +3085,16 @@
         "__arm_smccc_smc": "f93aae46"
       },
       "crc_entry_count": 4,
+      "exports": [
+        "exynos_pd_tz_restore",
+        "exynos_pd_tz_save"
+      ],
       "signed": false,
-      "sha256": "f8257fb231dd216149da949ed1eadd12ce7cb54ecf553bde89c043743004c2f9"
+      "sha256": "ad6636c9aad329fcfd09f20524c0be893e746be928f23d8bfb85f99c92d16be7"
     },
     {
       "name": "lib/modules/exynos-pm.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2574,12 +3148,13 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 50,
+      "exports": [],
       "signed": false,
-      "sha256": "4b88a5963f7e02f50a8200608f1c2009df28cf191adc76fd3768320ad7efd7b1"
+      "sha256": "d148d0b2ba3bea50f261b6be1337848b92626b3f373ff51dbb397fd069efa78b"
     },
     {
       "name": "lib/modules/exynos-pmu-if.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2606,12 +3181,18 @@
         "regmap_read": "46ba3fc4"
       },
       "crc_entry_count": 23,
+      "exports": [
+        "exynos_cpu",
+        "exynos_pmu_read",
+        "exynos_pmu_update",
+        "exynos_pmu_write"
+      ],
       "signed": false,
-      "sha256": "a349568ceb272131296d812ce1c10703bf80bc3cf9b957bc6e708a6a8297af59"
+      "sha256": "b94d433bcbcf33ca32e13cc20c35c85ebde53aae0e9c4a27df2672af61d8b091"
     },
     {
       "name": "lib/modules/exynos-reboot.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2632,12 +3213,20 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 17,
+      "exports": [
+        "exynos_mach_restart",
+        "exynos_reboot_ops",
+        "exynos_reboot_print_socinfo",
+        "exynos_reboot_pwrkey_status",
+        "exynos_reboot_register_acpm_ops",
+        "exynos_reboot_register_pmic_ops"
+      ],
       "signed": false,
-      "sha256": "465ddfca137273ffd6e357d0bb75ffa32b1c45c424375d9c5570270a4e27b6a5"
+      "sha256": "ac7c3555b84826f52118223113ded9ec3c57c093ebe72e79c931af56afd7769e"
     },
     {
       "name": "lib/modules/exynos-sdm.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2649,12 +3238,13 @@
         "__arm_smccc_smc": "f93aae46"
       },
       "crc_entry_count": 8,
+      "exports": [],
       "signed": false,
-      "sha256": "c11af019c8c99cf96677dea180135e415dc54345baf386b0f14a37137676042b"
+      "sha256": "b4fea633d4e441efee1f4fe29edf4c972c72f6d0a405df4c98ab679778a17d7f"
     },
     {
       "name": "lib/modules/exynos-seclog.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2684,12 +3274,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 26,
+      "exports": [],
       "signed": false,
-      "sha256": "eff68cc7d751fbf7929ab7e26b8fadd61e130d3effba74042bb10a337f61196e"
+      "sha256": "2bc2c3c24b9857de1bfbfa1b1735ee821972df74b3d6db12491c368888955ae6"
     },
     {
       "name": "lib/modules/exynos-seh.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2707,12 +3298,15 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 14,
+      "exports": [
+        "exynos_seh_set_cm_debug_function"
+      ],
       "signed": false,
-      "sha256": "6a3378982d46a27cc7ef86781f94d388245cd9bf07c31441267bd516828af261"
+      "sha256": "0132f822580890c8e5306aeea3a8120557960154c3b84f1a72046664401ca7d2"
     },
     {
       "name": "lib/modules/exynos-ssld.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2749,12 +3343,16 @@
         "atomic_notifier_chain_register": "2b9997fb"
       },
       "crc_entry_count": 33,
+      "exports": [
+        "ssld_notifier_chain_register",
+        "ssld_reboot_notifier_chain_register"
+      ],
       "signed": false,
-      "sha256": "057ec11b01e932bbc3f7854397d41f733e03064047e7e1216acbf9670f02361f"
+      "sha256": "23c6cd6d820f742435423a941fe50593b738624b004c7e33dda8317338d8b207"
     },
     {
       "name": "lib/modules/exynos-tzasc.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2774,12 +3372,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 16,
+      "exports": [],
       "signed": false,
-      "sha256": "aa62af7f647ad01f264f21f10306efce4b5d43c2480fa6941d9598b1366b74f6"
+      "sha256": "0510d59e0a38324f535c8df44e58ccf572289bfeb03d60296018c714535530fe"
     },
     {
       "name": "lib/modules/exynos-wow.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -2815,12 +3414,15 @@
         "_raw_spin_lock_irqsave": "34db050b"
       },
       "crc_entry_count": 32,
+      "exports": [
+        "exynos_wow_get_data"
+      ],
       "signed": false,
-      "sha256": "94ed4ccf951ee1a3f9ef1f0da50f27a7055a63d047f01246f9dc57299c6448c7"
+      "sha256": "a21bc42dd65ba586ebb47a3a861d9fcc095797a74c3c8caf3357a2c84f74c572"
     },
     {
       "name": "lib/modules/exynos_acpm.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -2901,12 +3503,36 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 77,
+      "exports": [
+        "acpm_enable_flexpmu_profiler",
+        "acpm_get_peri_timer",
+        "acpm_init_eint_clk_req",
+        "acpm_init_eint_nfc_clk_req",
+        "acpm_ipc_probe",
+        "acpm_ipc_release_channel",
+        "acpm_ipc_remove",
+        "acpm_ipc_request_channel",
+        "acpm_ipc_send_data",
+        "acpm_stop_log",
+        "acpm_time_calc",
+        "esca_ipc_release_channel",
+        "esca_ipc_send_data",
+        "exynos_acpm_bulk_read",
+        "exynos_acpm_bulk_write",
+        "exynos_acpm_force_apm_wdt_reset",
+        "exynos_acpm_read_reg",
+        "exynos_acpm_reboot",
+        "exynos_acpm_update_reg",
+        "exynos_acpm_write_reg",
+        "get_fvmap_base",
+        "is_acpm_ipc_busy"
+      ],
       "signed": false,
-      "sha256": "24febebb2118d436569cc0d617f108b0b2c30e73175361422e4aabb4466de153"
+      "sha256": "91cacb1fc7e31ba272e13c7c7355985d271e95bacec249d0094d032ba3354621"
     },
     {
       "name": "lib/modules/exynos_devfreq.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -3026,12 +3652,15 @@
         "trace_event_reg": "8353b76d"
       },
       "crc_entry_count": 116,
+      "exports": [
+        "exynos_devfreq_get_domain_freq"
+      ],
       "signed": false,
-      "sha256": "484e39b0ade9bf677dcd7ed02d14bd042e1f2f72ba129a519d6ef31e5a480679"
+      "sha256": "f4bb595794de248914d91eb5eadcbfcccb86ed572be324b1cb72b497848d87bb"
     },
     {
       "name": "lib/modules/exynos_mct.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -3078,12 +3707,15 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 43,
+      "exports": [
+        "exynos_get_mct_start"
+      ],
       "signed": false,
-      "sha256": "924683c6c9a00699edd5fdbbfef37a9c80758c077f2c9b497f14c54be0881e4c"
+      "sha256": "9a0a0e3e843e4e1de3965b06b1ca2b4dca12659cc6d6dcddcae0a6f240be154e"
     },
     {
       "name": "lib/modules/exynos_mfc.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -3280,12 +3912,13 @@
         "_dev_err": "8b29f9de"
       },
       "crc_entry_count": 193,
+      "exports": [],
       "signed": false,
-      "sha256": "357fd1a965ede9bb1bdbd0d4ca56b644905b3ce1ae7eb3f9bc3688de4705820c"
+      "sha256": "67de3655af6e60e3f7e145b912af99095403bbe54c2fdfb657cef617fa7ead85"
     },
     {
       "name": "lib/modules/exynos_pm_qos.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -3336,12 +3969,25 @@
         "_raw_spin_lock_irqsave": "34db050b"
       },
       "crc_entry_count": 47,
+      "exports": [
+        "exynos_pm_qos_add_notifier",
+        "exynos_pm_qos_add_request_trace",
+        "exynos_pm_qos_read_req_value",
+        "exynos_pm_qos_remove_notifier",
+        "exynos_pm_qos_remove_request",
+        "exynos_pm_qos_request",
+        "exynos_pm_qos_request_active",
+        "exynos_pm_qos_update_request",
+        "exynos_pm_qos_update_request_nosync",
+        "exynos_pm_qos_update_request_timeout",
+        "show_exynos_pm_qos_data"
+      ],
       "signed": false,
-      "sha256": "28d9954a85504b34f0e87fdcc160b3e015ae9b131fee14f90b2d5be37110d91b"
+      "sha256": "ecf4bc103bc4bda312e8e0211181df756db722bd62c8da68a073c425f6f1a78f"
     },
     {
       "name": "lib/modules/exynos_thermal_v2.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -3484,12 +4130,20 @@
         "trace_event_reg": "8353b76d"
       },
       "crc_entry_count": 139,
+      "exports": [
+        "cpufreq_cooling_get_level",
+        "exynos_build_static_power_table",
+        "exynos_cpufreq_cooling_register",
+        "exynos_tmu_extern_get_temp",
+        "exynos_tmu_get_data_from_tz",
+        "sec_bootstat_get_thermal"
+      ],
       "signed": false,
-      "sha256": "b7afd58432d709e92abe0e70b4d74713880f74f46635e61e808cfc0c91e6738b"
+      "sha256": "75c70500b9c1aa78e18e174aaf8332ab78af97f983a45cd9c8ee2786b989580e"
     },
     {
       "name": "lib/modules/exynos_tty.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -3605,12 +4259,16 @@
         "log_read_mmio": "630c7ed8"
       },
       "crc_entry_count": 112,
+      "exports": [
+        "exynos_serial_fifo_wait",
+        "s3c2410_serial_wake_peer"
+      ],
       "signed": false,
-      "sha256": "186a187c5bb5a815a14108fecd2f8d3bea867251d76b04f722e35b2913db3fbd"
+      "sha256": "17deab8a0084680dad173c398b8444a3e253bee14943478643b47ee0fe5d8662"
     },
     {
       "name": "lib/modules/exyswd-rng.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -3630,12 +4288,13 @@
         "panic": "f1e046cc"
       },
       "crc_entry_count": 16,
+      "exports": [],
       "signed": false,
-      "sha256": "cdc50638e6d747b308ec90338ce1192b410ee8ffc512025f61faa687e3e097a5"
+      "sha256": "43b715f9be7720b51456e792bae76ec6063c01b76369e644b5b805c27a3749a3"
     },
     {
       "name": "lib/modules/fb.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -3701,12 +4360,62 @@
         "__cfi_slowpath_diag": "4411a445"
       },
       "crc_entry_count": 62,
+      "exports": [
+        "fb_add_videomode",
+        "fb_alloc_cmap",
+        "fb_blank",
+        "fb_class",
+        "fb_copy_cmap",
+        "fb_dealloc_cmap",
+        "fb_default_cmap",
+        "fb_destroy_modedb",
+        "fb_destroy_modelist",
+        "fb_edid_add_monspecs",
+        "fb_edid_to_monspecs",
+        "fb_find_best_display",
+        "fb_find_best_mode",
+        "fb_find_mode",
+        "fb_find_mode_cvt",
+        "fb_find_nearest_mode",
+        "fb_firmware_edid",
+        "fb_get_buffer_offset",
+        "fb_get_color_depth",
+        "fb_get_mode",
+        "fb_invert_cmaps",
+        "fb_match_mode",
+        "fb_mode_is_equal",
+        "fb_notifier_call_chain",
+        "fb_pad_aligned_buffer",
+        "fb_pad_unaligned_buffer",
+        "fb_pan_display",
+        "fb_parse_edid",
+        "fb_prepare_logo",
+        "fb_register_client",
+        "fb_set_cmap",
+        "fb_set_suspend",
+        "fb_set_var",
+        "fb_show_logo",
+        "fb_unregister_client",
+        "fb_validate_mode",
+        "fb_var_to_videomode",
+        "fb_videomode_to_modelist",
+        "fb_videomode_to_var",
+        "framebuffer_alloc",
+        "framebuffer_release",
+        "is_firmware_framebuffer",
+        "num_registered_fb",
+        "register_framebuffer",
+        "registered_fb",
+        "remove_conflicting_framebuffers",
+        "remove_conflicting_pci_framebuffers",
+        "unregister_framebuffer"
+      ],
       "signed": false,
-      "sha256": "50c90c30b328994690c6cc830f0527e19e055c0e3bf316a50d6e48e9c10b2835"
+      "sha256": "93a650c32aa40b6a8baa79808acf7da4c2475c61c08f2f090e008e1f0f2e5644"
     },
     {
       "name": "lib/modules/fmp-core.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -3749,12 +4458,27 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 39,
+      "exports": [
+        "exynos_fmp_clear",
+        "exynos_fmp_crypt",
+        "exynos_fmp_fips_test",
+        "fmp_sha256_final",
+        "fmp_sha256_init",
+        "fmp_sha256_update",
+        "get_fmp",
+        "hmac_sha256_ctx_cleanup",
+        "hmac_sha256_final",
+        "hmac_sha256_init",
+        "hmac_sha256_update",
+        "is_fmp_fips_clean",
+        "is_fmp_fips_op"
+      ],
       "signed": false,
-      "sha256": "ec803f82aa5df8ddc8520157a27214b1f342d59843b6b338f7c39b7317a8f83e"
+      "sha256": "2cfbef00bb4d369e020959d061a38c65b723ac5b062ae018f1063db122f4cf34"
     },
     {
       "name": "lib/modules/freq-qos-tracer.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "system_wq": "2d3385d3",
@@ -3780,12 +4504,16 @@
         "freq_qos_add_request": "28498a88"
       },
       "crc_entry_count": 22,
+      "exports": [
+        "__freq_qos_tracer_add_request",
+        "freq_qos_tracer_remove_request"
+      ],
       "signed": false,
-      "sha256": "43d4c56643c26a2284db37c4946ed76887b73ce3ebe79ac37aebce83d3428261"
+      "sha256": "9f029498f9bfcbe734b475f0a2510fb26c3d2451399c651ab58401d1cf8f1b87"
     },
     {
       "name": "lib/modules/gnss_mbox.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -3815,12 +4543,23 @@
         "_raw_spin_lock_irqsave": "34db050b"
       },
       "crc_entry_count": 26,
+      "exports": [
+        "gnss_mbox_clear_all_interrupt",
+        "gnss_mbox_disable_irq",
+        "gnss_mbox_enable_irq",
+        "gnss_mbox_get_sr",
+        "gnss_mbox_register_irq",
+        "gnss_mbox_set_interrupt",
+        "gnss_mbox_set_sr",
+        "gnss_mbox_sw_reset",
+        "gnss_mbox_unregister_irq"
+      ],
       "signed": false,
-      "sha256": "fbfc13efa58c1a3142a3fbb862482f1389e2435028c607535429fa168db27ec1"
+      "sha256": "62548e049b002e0d3ef28a40befbbb0a0c95eff8040d9aa261b3e7069aab2fd8"
     },
     {
       "name": "lib/modules/gnssif.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -3928,12 +4667,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 104,
+      "exports": [],
       "signed": false,
-      "sha256": "ba00f9876f0054c160a5d1285c5bcfdea4f3991c66c904693bab3a50392e5df2"
+      "sha256": "2ccca666c3089b98391fc3b6806865ea8b3d7c811d7bb1d0263257404142d315"
     },
     {
       "name": "lib/modules/hardlockup-watchdog.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -3970,12 +4710,18 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 33,
+      "exports": [
+        "hardlockup_handler_notifier_list",
+        "hardlockup_notifier_list",
+        "hardlockup_watchdog_get_period",
+        "hardlockup_watchdog_get_thresh"
+      ],
       "signed": false,
-      "sha256": "60605ed949530bc63eb4fbad4b71e180f0ea9861ce5c56fc11804cdae583971a"
+      "sha256": "75a0269fd7c08d8aaaa55eb59eb0cfbe511e3038790085fc55515e349ced23e3"
     },
     {
       "name": "lib/modules/i2c-exynos5.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -4047,12 +4793,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 68,
+      "exports": [],
       "signed": false,
-      "sha256": "dd0c4c138c6052e6e46a91aea53d387b3a946a0e7b2e7551ca59dc9fa0a7cde0"
+      "sha256": "8409cd18458db1beeec3bd4c62aaf3f20195afdb56f1ed14b0fd9b1e75db7fe3"
     },
     {
       "name": "lib/modules/imgloader.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -4069,12 +4816,19 @@
         "_dev_err": "8b29f9de"
       },
       "crc_entry_count": 13,
+      "exports": [
+        "imgloader_boot",
+        "imgloader_desc_init",
+        "imgloader_desc_release",
+        "imgloader_get_phys_base",
+        "imgloader_shutdown"
+      ],
       "signed": false,
-      "sha256": "85d23a340a451060ee3987351ef3caeb9c3ee48a474aab73f271dcfb3f7f26fa"
+      "sha256": "e4d092c092f8bb1951290b6dda74537e276f28bb49b011b0fbc7baf18cad8b54"
     },
     {
       "name": "lib/modules/input_booster_lkm.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -4128,12 +4882,13 @@
         "mutex_lock": "d5977bfb"
       },
       "crc_entry_count": 50,
+      "exports": [],
       "signed": false,
-      "sha256": "1f5d20ef3d730d5abec49befe33adb4f2c21eba32fc397259db88985d3c018dd"
+      "sha256": "9788fda7e815d2c9fa056941e1f77d6d5b895d193434cb1a809b92e703e5e044"
     },
     {
       "name": "lib/modules/lpd_drv.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -4223,12 +4978,21 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 86,
+      "exports": [
+        "disp_is_on",
+        "lpd_config_notifier_call",
+        "lpd_config_notifier_register",
+        "lpd_config_notifier_unregister",
+        "lpd_notifier_call",
+        "lpd_notifier_register",
+        "lpd_notifier_unregister"
+      ],
       "signed": false,
-      "sha256": "003ac0e5e03b0ec843f0a47b1d756288784eb54d65145619d0934687cb1fe35a"
+      "sha256": "6ebac0137b25d4a11fabf70270fb49ff850f79a791dff431cab18e2789fe07b5"
     },
     {
       "name": "lib/modules/mali_kbase.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -4590,12 +5354,145 @@
         "dma_sync_single_for_device": "c4d476ce"
       },
       "crc_entry_count": 358,
+      "exports": [
+        "corestack_driver_control",
+        "exynos_migov_set_gpu_margin",
+        "exynos_migov_set_mode",
+        "exynos_stats_get_gpu_coeff",
+        "exynos_stats_get_gpu_cur_idx",
+        "exynos_stats_get_gpu_freq_table",
+        "exynos_stats_get_gpu_max_lock",
+        "exynos_stats_get_gpu_min_lock",
+        "exynos_stats_get_gpu_polling_speed",
+        "exynos_stats_get_gpu_queued_job_time",
+        "exynos_stats_get_gpu_queued_last_updated",
+        "exynos_stats_get_gpu_table_size",
+        "exynos_stats_get_gpu_time_in_state",
+        "exynos_stats_get_gpu_volt_table",
+        "exynos_stats_set_gpu_polling_speed",
+        "exynos_stats_set_queued_threshold_0",
+        "exynos_stats_set_queued_threshold_1",
+        "gpu_dvfs_get_clock",
+        "gpu_dvfs_get_cur_clock",
+        "gpu_dvfs_get_max_freq",
+        "gpu_dvfs_get_max_locked_freq",
+        "gpu_dvfs_get_min_freq",
+        "gpu_dvfs_get_min_locked_freq",
+        "gpu_dvfs_get_step",
+        "gpu_dvfs_get_utilization",
+        "gpu_dvfs_get_voltage",
+        "gpu_register_out_data",
+        "gpu_tmu_notifier",
+        "kbase_add_va_region",
+        "kbase_alloc_free_region",
+        "kbase_alloc_phy_pages",
+        "kbase_clk_rate_trace_manager_notify_all",
+        "kbase_context_debugfs_init",
+        "kbase_context_debugfs_term",
+        "kbase_context_mmap",
+        "kbase_create_context",
+        "kbase_destroy_context",
+        "kbase_device_get_list",
+        "kbase_device_put_list",
+        "kbase_disjoint_event_get",
+        "kbase_event_cleanup",
+        "kbase_event_dequeue",
+        "kbase_event_init",
+        "kbase_event_pending",
+        "kbase_event_post",
+        "kbase_event_wakeup",
+        "kbase_fence_ops",
+        "kbase_find_device",
+        "kbase_free_alloced_region",
+        "kbase_free_phy_pages_helper_locked",
+        "kbase_get_timeout_ms",
+        "kbase_gpu_mmap",
+        "kbase_gpu_vm_lock",
+        "kbase_gpu_vm_unlock",
+        "kbase_hwaccess_pm_halt",
+        "kbase_instr_hwcnt_clear",
+        "kbase_instr_hwcnt_dump_complete",
+        "kbase_instr_hwcnt_on_before_reset",
+        "kbase_instr_hwcnt_on_unrecoverable_error",
+        "kbase_instr_hwcnt_request_dump",
+        "kbase_is_page_migration_enabled",
+        "kbase_jd_done",
+        "kbase_jd_done_nolock",
+        "kbase_jd_exit",
+        "kbase_jd_init",
+        "kbase_jd_submit",
+        "kbase_jd_zap_context",
+        "kbase_job_slot_init",
+        "kbase_job_slot_term",
+        "kbase_js_update_ctx_priority",
+        "kbase_mem_alloc",
+        "kbase_mem_free",
+        "kbase_mem_free_region",
+        "kbase_mem_kref_free",
+        "kbase_mem_pool_grow",
+        "kbase_mem_pool_init",
+        "kbase_mem_pool_set_max_size",
+        "kbase_mem_pool_term",
+        "kbase_mem_term",
+        "kbase_mmu_disable",
+        "kbase_mmu_insert_pages",
+        "kbase_mmu_update",
+        "kbase_page_migration_enabled",
+        "kbase_pm_always_on_policy_ops",
+        "kbase_pm_ca_get_core_mask",
+        "kbase_pm_clock_off",
+        "kbase_pm_clock_on",
+        "kbase_pm_coarse_demand_policy_ops",
+        "kbase_pm_context_active",
+        "kbase_pm_context_idle",
+        "kbase_pm_disable_interrupts",
+        "kbase_pm_enable_interrupts",
+        "kbase_pm_get_active_cores",
+        "kbase_pm_get_policy",
+        "kbase_pm_get_present_cores",
+        "kbase_pm_get_ready_cores",
+        "kbase_pm_get_trans_cores",
+        "kbase_pm_list_policies",
+        "kbase_pm_release_gpu_cycle_counter",
+        "kbase_pm_request_gpu_cycle_counter",
+        "kbase_pm_request_gpu_cycle_counter_l2_is_on",
+        "kbase_pm_reset_done",
+        "kbase_pm_set_policy",
+        "kbase_pm_wait_for_desired_state",
+        "kbase_pm_wait_for_gpu_power_down",
+        "kbase_pm_wait_for_poweroff_work_complete",
+        "kbase_prepare_to_reset_gpu",
+        "kbase_reg_read",
+        "kbase_reg_write",
+        "kbase_region_tracker_find_region_base_address",
+        "kbase_region_tracker_find_region_enclosing_address",
+        "kbase_release_device",
+        "kbase_remove_va_region",
+        "kbase_reset_gpu",
+        "kbase_reset_gpu_wait",
+        "kbase_sync_now",
+        "kbase_sync_single_for_cpu",
+        "kbase_sync_single_for_device",
+        "kbase_synchronize_irqs",
+        "kbase_vmap",
+        "kbase_vunmap",
+        "kbasep_debug_assert_call_hook",
+        "kbasep_find_enclosing_cpu_mapping_offset",
+        "kbasep_find_enclosing_gpu_mapping_start_and_offset",
+        "kbasep_js_release_privileged_ctx",
+        "kbasep_js_schedule_privileged_ctx",
+        "kbasep_kinstr_jm_atom_state",
+        "kbasep_pm_metrics_init",
+        "kbasep_pm_metrics_term",
+        "register_frag_utils_change_notifier",
+        "unregister_frag_utils_change_notifier"
+      ],
       "signed": false,
-      "sha256": "ac01a124444ea49db05e808d4b4ec7e1a587a1f71ee9fae5fddb65058527357f"
+      "sha256": "69710cbe187bf165640099e8fedbd5ae68a3545474a8e9f17a7fa4b727b26010"
     },
     {
       "name": "lib/modules/mcd-panel-lx83805_boe_large.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -4628,12 +5525,13 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 29,
+      "exports": [],
       "signed": false,
-      "sha256": "e9e999b550e05ec24d837bae054f52cfcfe8e29358c0b06ce3d24cbb7e44eace"
+      "sha256": "4a1116cd128b9c0d3d1760144046d1f62119224165e252cf1087d021917e01f1"
     },
     {
       "name": "lib/modules/mcd-panel-lx83806_sdc_large.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -4666,12 +5564,13 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 29,
+      "exports": [],
       "signed": false,
-      "sha256": "77584aa1ee3b495086b69303eb9718827ad535d6dd545d650bd930d2ca184c3a"
+      "sha256": "df3a6838f9022b9407ad1e0e60245935ccbe6639f0ab5fccd78babeae47eed18"
     },
     {
       "name": "lib/modules/mcd-panel.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -4846,12 +5745,185 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 171,
+      "exports": [
+        "attr_exist_for_each",
+        "attr_show_for_each",
+        "attr_store_for_each",
+        "check_aod_seqtbl_exist",
+        "clear_dpui_log",
+        "copr_reg_to_byte_array",
+        "copy_from_sliced_byte_array",
+        "copy_resource",
+        "copy_resource_slice",
+        "copy_to_sliced_byte_array",
+        "create_delay",
+        "create_dumpinfo",
+        "create_resource",
+        "create_rx_packet",
+        "create_sequence",
+        "create_timer_delay_begin",
+        "create_tx_packet",
+        "deregister_common_panel",
+        "destroy_delay",
+        "destroy_dumpinfo",
+        "destroy_resource",
+        "destroy_rx_packet",
+        "destroy_sequence",
+        "destroy_timer_delay_begin",
+        "destroy_tx_packet",
+        "disp_div64",
+        "disp_interpolation64",
+        "disp_pow",
+        "dpui_logging_notify",
+        "dpui_logging_register",
+        "dpui_logging_unregister",
+        "find_copr_reg_by_name",
+        "find_panel_dumpinfo",
+        "find_panel_maptbl_by_substr",
+        "find_panel_resource",
+        "gamma_table_interpolation_round",
+        "get_actual_brightness",
+        "get_actual_brightness_index",
+        "get_brightness_pac_step",
+        "get_brightness_pac_step_by_subdev_id",
+        "get_copr_reg_name",
+        "get_copr_reg_offset",
+        "get_copr_reg_packed_size",
+        "get_copr_reg_ptr",
+        "get_copr_reg_size",
+        "get_dimming_gamma",
+        "get_dpui_log",
+        "get_dpui_u32_field",
+        "get_lcd_info",
+        "get_lk_boot_panel_id",
+        "get_mafpc_device",
+        "get_panel_refresh_mode",
+        "get_panel_refresh_rate",
+        "get_panel_resource_size",
+        "get_panel_vrr",
+        "get_resource_name",
+        "get_resource_size",
+        "get_subdev_actual_brightness_index",
+        "hextos32",
+        "inc_dpui_u32_field",
+        "init_dimming_info",
+        "init_dimming_mtp",
+        "is_hbm_brightness",
+        "is_panel_resource_initialized",
+        "is_resource_initialized",
+        "is_resource_mutable",
+        "is_valid_resource",
+        "mafpc_device_create",
+        "mafpc_device_init",
+        "maptbl_4d_index",
+        "maptbl_clone",
+        "maptbl_cmp_shape",
+        "maptbl_copy",
+        "maptbl_create",
+        "maptbl_deepcopy",
+        "maptbl_destroy",
+        "maptbl_fill",
+        "maptbl_get_indexof_box",
+        "maptbl_get_indexof_col",
+        "maptbl_get_indexof_layer",
+        "maptbl_get_indexof_n_dimen_element",
+        "maptbl_get_indexof_row",
+        "maptbl_getidx",
+        "maptbl_getidx_from_props",
+        "maptbl_index",
+        "maptbl_index_to_pos",
+        "maptbl_init",
+        "maptbl_is_index_in_bound",
+        "maptbl_is_initialized",
+        "maptbl_memcpy",
+        "maptbl_pos_to_index",
+        "maptbl_print",
+        "of_get_panel_display_modes",
+        "of_get_panel_gpio",
+        "of_get_panel_power_ctrl",
+        "of_get_panel_regulator",
+        "panel_bl_aor_interpolation_2",
+        "panel_bl_get_acl_opr",
+        "panel_bl_get_acl_pwrsave",
+        "panel_bl_get_brightness_set_count",
+        "panel_bl_get_smooth_transition",
+        "panel_bl_irc_interpolation",
+        "panel_cmd_log",
+        "panel_cond_else",
+        "panel_cond_endif",
+        "panel_device_create",
+        "panel_device_destroy",
+        "panel_device_exit",
+        "panel_device_init",
+        "panel_display_modes_release",
+        "panel_do_aod_seqtbl_by_name_nolock",
+        "panel_do_seqtbl_by_name",
+        "panel_do_seqtbl_by_name_nolock",
+        "panel_function_insert",
+        "panel_function_insert_array",
+        "panel_function_lookup",
+        "panel_get_cur_state",
+        "panel_get_dump_resource",
+        "panel_get_property_value",
+        "panel_gpio_create",
+        "panel_gpio_destroy",
+        "panel_init_dumpinfo",
+        "panel_is_dump_status_success",
+        "panel_lib_rdinfo_alloc_buffer",
+        "panel_lib_rdinfo_copy",
+        "panel_lib_rdinfo_create",
+        "panel_lib_rdinfo_destroy",
+        "panel_lib_rdinfo_free_buffer",
+        "panel_lib_res_update_info_copy",
+        "panel_lib_res_update_info_create",
+        "panel_lib_res_update_info_destroy",
+        "panel_lib_resinfo_alloc_buffer",
+        "panel_lib_resinfo_copy",
+        "panel_lib_resinfo_create",
+        "panel_lib_resinfo_destroy",
+        "panel_lib_resinfo_free_buffer",
+        "panel_log_level",
+        "panel_mode_create",
+        "panel_mode_debug_printmodeline",
+        "panel_mode_info_printmodeline",
+        "panel_mode_set_name",
+        "panel_mode_vscan",
+        "panel_property_get_value",
+        "panel_property_set_value",
+        "panel_regulator_create",
+        "panel_regulator_destroy",
+        "panel_resource_copy",
+        "panel_resource_copy_and_clear",
+        "panel_resource_update_by_name",
+        "panel_set_property_value",
+        "panel_vote_up_to_probe",
+        "print_dpui_field",
+        "print_resource",
+        "process_dimming",
+        "read_panel_id",
+        "refresh_mode_to_str",
+        "register_common_panel",
+        "s32tohex",
+        "set_dpui_field",
+        "set_dpui_u32_field",
+        "snprintf_property",
+        "snprintf_resource",
+        "snprintf_resource_data",
+        "str_to_refresh_mode",
+        "update_dpui_log",
+        "usdm_abd_init",
+        "usdm_abd_mask_bit",
+        "usdm_abd_save_bit",
+        "usdm_abd_save_str",
+        "usdm_abd_simple_print",
+        "usdm_print_bytes"
+      ],
       "signed": false,
-      "sha256": "841938748b5d997981c636b430ba3f87f0e21a58eb1fe991531680e7d9b850c9"
+      "sha256": "d16f8f0387ede9c72809ccb53e43b88c12618f934cdc4c2ce800b0d10121eb98"
     },
     {
       "name": "lib/modules/memlogger.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -4930,12 +6002,39 @@
         "__cfi_slowpath_diag": "4411a445"
       },
       "crc_entry_count": 75,
+      "exports": [
+        "memlog_alloc",
+        "memlog_alloc_array",
+        "memlog_alloc_direct",
+        "memlog_alloc_dump",
+        "memlog_alloc_file",
+        "memlog_alloc_printf",
+        "memlog_copy_log_to_kmsg",
+        "memlog_do_dump",
+        "memlog_dump_direct_to_file",
+        "memlog_free",
+        "memlog_get_desc",
+        "memlog_get_obj_by_name",
+        "memlog_is_data_remaining",
+        "memlog_manual_sync_to_file",
+        "memlog_obj_set_sysfs_mode",
+        "memlog_register",
+        "memlog_register_data_to_string",
+        "memlog_set_file_event_threshold",
+        "memlog_sync_to_file",
+        "memlog_unregister",
+        "memlog_write",
+        "memlog_write_array",
+        "memlog_write_file",
+        "memlog_write_printf",
+        "memlog_write_vsprintf"
+      ],
       "signed": false,
-      "sha256": "c91e4e90c20817771be924aa2c3366bf3914afd866bfe026d8b2bcdc4bbd68b5"
+      "sha256": "b84ae5f3e642b577639dec0475846e3556d06ff7054048811b19ce5f3fdd6f60"
     },
     {
       "name": "lib/modules/mx_client_test.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -4978,31 +6077,33 @@
         "scsc_printk_tag": "b2990777"
       },
       "crc_entry_count": 39,
+      "exports": [],
       "signed": false,
-      "sha256": "bb096d2bb57936a83a98e2384522d5db68ec2ac93ec5baa8ad322f348b8d78ec"
+      "sha256": "b536c0bcf0cb61807b9822b72d94994b3cda292bebb56c1e02a565ea4cc42330"
     },
     {
       "name": "lib/modules/nanohub.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memmove": "5a9f1d63",
         "memcpy": "4829a47e",
         "memset": "dcb764ad",
         "__stack_chk_fail": "c2c193d2",
+        "kobject_uevent_env": "4df53a7b",
         "kstrtou16": "4af6ddf0",
         "_ctype": "11089ac7",
         "kstrtouint": "3b6c41ea",
         "sec_vib_notifier_unregister": "ab747b6e",
         "sec_vib_notifier_register": "7daa6100",
-        "input_event": "abd55a60",
         "sb_get_lpcharge": "f1bf6fd0",
         "get_lcd_info": "907fa746",
         "completion_done": "ddf6ad7a",
         "sysfs_streq": "222e7ce2",
+        "input_event": "abd55a60",
+        "input_set_abs_params": "becc9758",
         "input_free_device": "1ebde5ab",
         "input_register_device": "8fc88223",
-        "input_set_abs_params": "becc9758",
         "input_set_capability": "b9aeee3b",
         "input_allocate_device": "2e6f7853",
         "input_unregister_device": "1281fb8d",
@@ -5226,13 +6327,26 @@
         "rtc_read_time": "f2a28f3e",
         "rtc_class_open": "9069f21b"
       },
-      "crc_entry_count": 240,
+      "crc_entry_count": 241,
+      "exports": [
+        "contexthub_notifier_register",
+        "destroy_sensor_class",
+        "sensors_class",
+        "sensors_class_exit",
+        "sensors_class_init",
+        "sensors_create_symlink",
+        "sensors_event_class",
+        "sensors_register",
+        "sensors_remove_symlink",
+        "sensors_unregister",
+        "ssp_get_discharing_adc"
+      ],
       "signed": false,
-      "sha256": "8c8f0800668583e1a1e941cfb906788ae5f992f4282ec96b580e4b7fa33b9d5b"
+      "sha256": "a0d97eca0623316ac19b1cd488f47a07664b3406be4efcb56b42a350e5c0edfa"
     },
     {
       "name": "lib/modules/phy-exynos-mipi-dsim.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -5259,12 +6373,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 23,
+      "exports": [],
       "signed": false,
-      "sha256": "e4b56fb221277e930d6907f5255a6ba3f8ab26352b97d75985fdb992ef47a249"
+      "sha256": "c7028273f17b409cb9fec50c6fd92f08ada33ef0a37986da2b68bb1fa5b5e5a7"
     },
     {
       "name": "lib/modules/phy-exynos-usbdrd-super.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -5339,12 +6454,38 @@
         "__cfi_slowpath_diag": "4411a445"
       },
       "crc_entry_count": 71,
+      "exports": [
+        "exynos_usbdrd_dp_ilbk",
+        "exynos_usbdrd_ldo_external_control",
+        "exynos_usbdrd_ldo_manual_control",
+        "exynos_usbdrd_phy_bc_check",
+        "exynos_usbdrd_phy_conn",
+        "exynos_usbdrd_phy_set",
+        "exynos_usbdrd_phy_set_common",
+        "exynos_usbdrd_phy_set_mode",
+        "exynos_usbdrd_phy_tune",
+        "exynos_usbdrd_phy_vendor_set",
+        "exynos_usbdrd_phy_vol_set",
+        "exynos_usbdrd_pipe3_disable",
+        "exynos_usbdrd_pipe3_enable",
+        "exynos_usbdrd_shutdown_notice",
+        "is_otg_only",
+        "main_hcd_wakelock",
+        "otg_connection",
+        "otg_is_connect",
+        "phycon_base_addr",
+        "shared_hcd_wakelock",
+        "usb_idle_ip_index",
+        "usb_user_scenario",
+        "xhci_exynos_pm_state",
+        "xhci_exynos_wake_lock"
+      ],
       "signed": false,
-      "sha256": "897f4d815f47f102386b1630452cad752e000c9fd16940820f969585afbf157f"
+      "sha256": "01f32695d13d136308bb6c72f57efbae2129c31d6a0d6b6ecbbc48585887e238"
     },
     {
       "name": "lib/modules/pinctrl-samsung-core.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -5419,12 +6560,17 @@
         "_dev_err": "8b29f9de"
       },
       "crc_entry_count": 71,
+      "exports": [
+        "exynos_cmgp_eint_wake_mask_array",
+        "exynos_eint_to_pin_num",
+        "exynos_eint_wake_mask_array"
+      ],
       "signed": false,
-      "sha256": "43576f2d2a90db555f22a2f9a5dd109fb0fe8517129be118557f76baab9188bf"
+      "sha256": "bedfe22abacb22978a88d511ae6bc425a619b899b2e1f76ee80760795dde5bcb"
     },
     {
       "name": "lib/modules/pl330.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -5505,12 +6651,18 @@
         "_dev_err": "8b29f9de"
       },
       "crc_entry_count": 77,
+      "exports": [
+        "__pl330_prep_dma_cyclic",
+        "arm_exynos_dma_mcode_ops",
+        "pl330_dma_debug",
+        "pl330_dma_getposition"
+      ],
       "signed": false,
-      "sha256": "e22597868a88a1c37c10eb50a3fb85978340e7432cdd64c5a011913684157e91"
+      "sha256": "4a5293be1959d7bcc6080537808743615f0d3a02af04668ab18295303f55ea0d"
     },
     {
       "name": "lib/modules/plugin_dbg.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -5534,12 +6686,13 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 20,
+      "exports": [],
       "signed": false,
-      "sha256": "a86edeece2fe9e80dc3b4dc58cbb3080614ca4d417cde8ec6b2b50ad8acb05d4"
+      "sha256": "d2ac5dc27a8c05f02efbccb2faf11ce8f73b5c319c112e75c0173f7dfa2250e9"
     },
     {
       "name": "lib/modules/pmic_class.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "cpu_hwcap_keys": "d14fef22",
@@ -5551,12 +6704,16 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 8,
+      "exports": [
+        "pmic_device_create",
+        "pmic_device_destroy"
+      ],
       "signed": false,
-      "sha256": "6de3f4a84ca326229834d72290716bd934b636e080341aff693cb0110b6aec8c"
+      "sha256": "37d208838891a33554a0a98b5aa84174446c9b0ad17b13c80f8d8dfe4941fbda"
     },
     {
       "name": "lib/modules/pwm-samsung.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -5597,12 +6754,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 37,
+      "exports": [],
       "signed": false,
-      "sha256": "cf4160cef8ba01225aba83b9beca4e1bcb211cde01d049462572bda700556be0"
+      "sha256": "489029549775d24160eaec42ec2e9d936ba05472197719e153f642603995af57"
     },
     {
       "name": "lib/modules/rtc-s2mpw03.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -5636,12 +6794,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 30,
+      "exports": [],
       "signed": false,
-      "sha256": "4f9394bf7cbedcbc4ed1cbbf9d440619621eeb4694dde174560ce48f9abadb4b"
+      "sha256": "6e353e0ea80e5d8c3a0f293e8a158d69a8eb16023a4098c7efa1bf7aea2446e2"
     },
     {
       "name": "lib/modules/s2mpw03-charger.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -5686,12 +6845,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 41,
+      "exports": [],
       "signed": false,
-      "sha256": "3bc91873da29df693fcc8d3b212ebe41c4f264e13aed4ec01c87e581467e2aec"
+      "sha256": "2b7bb9114a80f3bc02390c4c3fe975f2cfdb7d7c06d61a3843d604a5d893a70f"
     },
     {
       "name": "lib/modules/s2mpw03-fuelgauge.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -5752,12 +6912,13 @@
         "s2mpw03_ext_bus_set": "652bb3d0"
       },
       "crc_entry_count": 57,
+      "exports": [],
       "signed": false,
-      "sha256": "82db7840ed8c5664925aceb8069cd2b60d9d6e5dcd13cf37d59d13fed1efa0b6"
+      "sha256": "8764ffa99a411338c294df14d5ed118bcb4510e46d30c5f1e4660d1ad7dafa70"
     },
     {
       "name": "lib/modules/s2mpw03-muic.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -5787,12 +6948,16 @@
         "of_find_node_by_name": "6e72f5df"
       },
       "crc_entry_count": 26,
+      "exports": [
+        "s2mpw03_init_muic",
+        "s2mpw03_muic_unregister"
+      ],
       "signed": false,
-      "sha256": "01f795aa0afa28c5a0b1f978df4924102e0ab3bb54c0e884e88cec002d46c73e"
+      "sha256": "3b319dc4c87dea943bcdcfdf29b84185b58f8d39b7ec1c6344113732e177a41a"
     },
     {
       "name": "lib/modules/s2mpw03-regulator.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -5824,12 +6989,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 28,
+      "exports": [],
       "signed": false,
-      "sha256": "fde147fb5e6957fc1dbfc6bee68cefe53828878b817493817fd2d3383fd65776"
+      "sha256": "16804680139b12dc1f75dabe7a2f49bc94ccacf541183eb2e6f2ded2747df7a7"
     },
     {
       "name": "lib/modules/s2mpw03_key.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -5867,12 +7033,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 34,
+      "exports": [],
       "signed": false,
-      "sha256": "5fc7db471378e99610c209f04bbb8bb3729e0ae6dcc90f0c5069772d57b1357a"
+      "sha256": "08c5d09b86dda8ee6763897b8c90e5d9ca3452c7de04b1914de138d6d2e20f6a"
     },
     {
       "name": "lib/modules/s2mpw03_mfd.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -5938,12 +7105,20 @@
         "mutex_lock": "d5977bfb"
       },
       "crc_entry_count": 62,
+      "exports": [
+        "s2mpw03_bulk_read",
+        "s2mpw03_bulk_write",
+        "s2mpw03_ext_bus_set",
+        "s2mpw03_read_reg",
+        "s2mpw03_update_reg",
+        "s2mpw03_write_reg"
+      ],
       "signed": false,
-      "sha256": "e9925d87ee60e89a37c8c378e75aeb25a462efb76587680c0089c8fcf664dfbd"
+      "sha256": "97ab122e9d3788f95711fccb32c739c2d2635c3c3365d25f86c21a4038fe00fa"
     },
     {
       "name": "lib/modules/s3c2410_wdt.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -6005,12 +7180,19 @@
         "atomic_notifier_chain_register": "2b9997fb"
       },
       "crc_entry_count": 58,
+      "exports": [
+        "s3c2410wdt_keepalive_common",
+        "s3c2410wdt_keepalive_emergency",
+        "s3c2410wdt_reset_confirm",
+        "s3c2410wdt_set_emergency_stop",
+        "secdbg_wdd_register_ping_notifier"
+      ],
       "signed": false,
-      "sha256": "2d97d2954a2d8dfa95f4dec5d5e2e67923c74579b0bbd19411f13d12c562b878"
+      "sha256": "2cf07c01756bc94bd0d5a739932d3c99a9d189630c4f6bf4c3a248682282f5b3"
     },
     {
       "name": "lib/modules/s5e5515_sound.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -6072,12 +7254,13 @@
         "devm_snd_soc_register_card": "60862be7"
       },
       "crc_entry_count": 58,
+      "exports": [],
       "signed": false,
-      "sha256": "f28fe87067b50d3341a631eceeee1c3937eae3a54fe9ca1562a4f94b3daed6df"
+      "sha256": "4675f2d695e2a82aebc40d949a170552bc3d1b0ba226ff6d8a1e67594572fa25"
     },
     {
       "name": "lib/modules/samsung-dma.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -6096,12 +7279,15 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 15,
+      "exports": [
+        "samsung_dmadev_get_ops"
+      ],
       "signed": false,
-      "sha256": "70523481191e73de752758388e7a37bbcaafd290b62720c01cb438fba30e6868"
+      "sha256": "7f6f01d753885888aa4d2c3b2947dd343c356ea11cd29a517a8963e511e3fb82"
     },
     {
       "name": "lib/modules/samsung-iommu-group.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__ubsan_handle_cfi_check_fail_abort": "df7a4c69",
@@ -6113,12 +7299,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 8,
+      "exports": [],
       "signed": false,
-      "sha256": "f5f5d13eb38cf6273e3a93f111d26c6ae83a6f11ef4c0b2c1c42e1ed62e7bb06"
+      "sha256": "1d089cddb81102d615af6a40ee9fcf46a2ffa796edebe5fe17878a25704293bf"
     },
     {
       "name": "lib/modules/samsung-secure-iova.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -6140,12 +7327,16 @@
         "gen_pool_first_fit_align": "5e855e56"
       },
       "crc_entry_count": 18,
+      "exports": [
+        "secure_iova_alloc",
+        "secure_iova_free"
+      ],
       "signed": false,
-      "sha256": "9d1bad668c0dabd3dea9f66364824e072de5aae73bb8a32c54b6b9c166c969cb"
+      "sha256": "aa5ef6f704e07f07e69d7b30fc25d243c6641ec260cf0285ead1e8e278f43b7a"
     },
     {
       "name": "lib/modules/samsung_dma_heap.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -6287,12 +7478,17 @@
         "ktime_get": "b43f9365"
       },
       "crc_entry_count": 138,
+      "exports": [
+        "samsung_dma_buffer_alloc",
+        "samsung_dma_buffer_free",
+        "samsung_export_dmabuf"
+      ],
       "signed": false,
-      "sha256": "cef9fb3244a98c6e7bb28934e7fe392d4014ff14fd3c1f436d7fe6dbeb8c8e13"
+      "sha256": "ea61c5a010b531da63926de3d2c3850a973a81eacadba570a1797d8e94bd7bd2"
     },
     {
       "name": "lib/modules/samsung_iommu.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -6380,12 +7576,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 84,
+      "exports": [],
       "signed": false,
-      "sha256": "ee452ac5b14c7d7f9a5dec260b7d544223c981bf5ef4d4ae1300ccb9af8b5b64"
+      "sha256": "e820060a40ddb8fa291e8957675fdfb77c635e2405ff438579617a7efaae8963"
     },
     {
       "name": "lib/modules/sb-adc.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -6420,12 +7617,33 @@
         "mutex_lock": "d5977bfb"
       },
       "crc_entry_count": 31,
+      "exports": [
+        "sb_adc_add",
+        "sb_adc_all_update",
+        "sb_adc_check_param_list",
+        "sb_adc_del",
+        "sb_adc_delf",
+        "sb_adc_free_param_list",
+        "sb_adc_get",
+        "sb_adc_get_adc",
+        "sb_adc_get_adc_now",
+        "sb_adc_get_adc_nowf",
+        "sb_adc_get_adcf",
+        "sb_adc_get_param_list",
+        "sb_adc_get_value",
+        "sb_adc_get_value_now",
+        "sb_adc_get_value_nowf",
+        "sb_adc_get_valuef",
+        "sb_adc_set",
+        "sb_adc_update",
+        "sb_adc_updatef"
+      ],
       "signed": false,
-      "sha256": "5b2c97e2e289997760005c46807b7bd5e34d4f0375cdc6019c114195934e91b2"
+      "sha256": "fbdf66a7087837a783e2d6fcf7c9f3b3a6ee668301d589c72276737d2bcab2f0"
     },
     {
       "name": "lib/modules/sb-cisd.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -6448,12 +7666,18 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 19,
+      "exports": [
+        "sb_cisd_count",
+        "sb_cisd_count_pad",
+        "sb_cisd_get_data",
+        "sb_cisd_set_data"
+      ],
       "signed": false,
-      "sha256": "266439f00eb3ee23177627df2c0de23347938251ddb0fcb26a2e4a5931004b21"
+      "sha256": "80becd248f8baaf4bf13fe8befe7a5472fd22a114fe20fb94cd81e1e0f4a9ee6"
     },
     {
       "name": "lib/modules/sb-core.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -6508,12 +7732,45 @@
         "__mutex_init": "a571f6b0"
       },
       "crc_entry_count": 51,
+      "exports": [
+        "_sb_vote_set",
+        "sb_misc_exit",
+        "sb_misc_init",
+        "sb_notify_call",
+        "sb_notify_call_work",
+        "sb_notify_register",
+        "sb_notify_unregister",
+        "sb_pq_clear",
+        "sb_pq_create",
+        "sb_pq_destroy",
+        "sb_pq_empty",
+        "sb_pq_get_data",
+        "sb_pq_get_en",
+        "sb_pq_get_pri",
+        "sb_pq_pop",
+        "sb_pq_push",
+        "sb_pq_remove",
+        "sb_pq_set_data",
+        "sb_pq_set_pri",
+        "sb_pq_top",
+        "sb_sysfs_add_attrs",
+        "sb_sysfs_create_attrs",
+        "sb_sysfs_remove_attrs",
+        "sb_vote_create",
+        "sb_vote_destroy",
+        "sb_vote_find",
+        "sb_vote_get",
+        "sb_vote_get_result",
+        "sb_vote_refresh",
+        "sb_vote_set_pri",
+        "sb_vote_show"
+      ],
       "signed": false,
-      "sha256": "fe98ccec0291c057f37236c201e2b5adef311466e84503ed92f95b25c82c3de2"
+      "sha256": "61682f2a4dfd19bf0daa9a8209b68df7ddea883da3bab90f0ba44ac4b19cb7bb"
     },
     {
       "name": "lib/modules/sb-ctrl.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "kmalloc_caches": "7628175a",
@@ -6531,12 +7788,17 @@
         "__mutex_init": "a571f6b0"
       },
       "crc_entry_count": 14,
+      "exports": [
+        "add_sb_ctrl_it",
+        "sb_ctrl_create",
+        "sb_ctrl_set"
+      ],
       "signed": false,
-      "sha256": "cc6797250851fe3b532bdf660695a75e7fd121d52e0ec6f7000aa5157049d78c"
+      "sha256": "55ae2987ca68da1eaa986e209a75622c3a5dc7b2013271fe88a12ab23196cabb"
     },
     {
       "name": "lib/modules/sb-ext.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "param_ops_charp": "81f70052",
@@ -6546,12 +7808,28 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 6,
+      "exports": [
+        "sb_chg_mode_name",
+        "sb_get_boot_mode",
+        "sb_get_bst_str",
+        "sb_get_cm_str",
+        "sb_get_ct_str",
+        "sb_get_factory_mode",
+        "sb_get_fg_reset",
+        "sb_get_hl_str",
+        "sb_get_lpcharge",
+        "sb_get_misc_test",
+        "sb_get_sales_code",
+        "sb_get_tz_str",
+        "sb_get_wirelessd",
+        "sb_voter_name"
+      ],
       "signed": false,
-      "sha256": "fe1fc3362b987d5acb8c62c1085a18797c7237e2224d8ecac6f732532fffd703"
+      "sha256": "e3705cce87f34b92214550cff71e06be187c755cf199f73f29e458c00a4ca395"
     },
     {
       "name": "lib/modules/sb-forced-ept.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "kmalloc_caches": "7628175a",
@@ -6567,12 +7845,13 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 12,
+      "exports": [],
       "signed": false,
-      "sha256": "8a1cc2df9a4db4dee803d91f5bdaf3db7aa42e09831cdf76502a6946a5a934f6"
+      "sha256": "4e9bea305a40c981f52bd74b7c6e09986d6657acd63172f78821d15ed4346914"
     },
     {
       "name": "lib/modules/sb-startup.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -6606,12 +7885,16 @@
         "sb_pq_push": "de6b8011"
       },
       "crc_entry_count": 30,
+      "exports": [
+        "sb_startup_is_activated",
+        "sb_startup_register"
+      ],
       "signed": false,
-      "sha256": "ae7d52352a00767c97b14b8ca1b5473aeb5db11d6bab71b9385433530a917fdc"
+      "sha256": "68fcd6d4e3e5b49d9dcf58b9189a972e396bd8bbf00e953e80b7075d74e5f83c"
     },
     {
       "name": "lib/modules/sb-step-base.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "kmalloc_caches": "7628175a",
@@ -6624,12 +7907,13 @@
         "add_sb_ctrl_it": "fe9dadea"
       },
       "crc_entry_count": 9,
+      "exports": [],
       "signed": false,
-      "sha256": "908fd64d8bbefbd44ec64ee54837a695d88e1f234064c6a93bb1489657c67cab"
+      "sha256": "d77666779b5bbcab9f67484cf11fcc7720a3e15903f8a2c2ae51cd101b6a374a"
     },
     {
       "name": "lib/modules/sb-step-watch5.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -6650,12 +7934,13 @@
         "add_sb_ctrl_it": "fe9dadea"
       },
       "crc_entry_count": 17,
+      "exports": [],
       "signed": false,
-      "sha256": "4fdaf8d5797cf78be90ef865728568cb6106d3a99f48600d064bad9e54012c62"
+      "sha256": "989185e2bc39951e5fbf0bd82132cd20d4760a18a36eb6e242e0d4d9658fd1ac"
     },
     {
       "name": "lib/modules/sb-step-watch6.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -6677,12 +7962,13 @@
         "add_sb_ctrl_it": "fe9dadea"
       },
       "crc_entry_count": 18,
+      "exports": [],
       "signed": false,
-      "sha256": "6e6d01e1e003e20f5e9a6d28507a2afd569055a8178d748e1a29986d9ef011fb"
+      "sha256": "c8e52e882e2957515250300f9897338fd5bed761c1d7ee98d32b1c6e419e7ba6"
     },
     {
       "name": "lib/modules/sb-temp-base.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "kmalloc_caches": "7628175a",
@@ -6702,12 +7988,13 @@
         "add_sb_ctrl_it": "fe9dadea"
       },
       "crc_entry_count": 16,
+      "exports": [],
       "signed": false,
-      "sha256": "d8a87b6e75d0b60aecff63d82ee0b668a7267b9de9a1a2bcf228fdd6077ea540"
+      "sha256": "ffa161981f8d02bf2d49eca10aa34a2c62ce88c52cbc78f0914a7f771d87129f"
     },
     {
       "name": "lib/modules/sb-temp-watch6.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "kmalloc_caches": "7628175a",
@@ -6727,12 +8014,13 @@
         "add_sb_ctrl_it": "fe9dadea"
       },
       "crc_entry_count": 16,
+      "exports": [],
       "signed": false,
-      "sha256": "d88f76bbc323c8c83aea2c7af465efc91431c3a81c117816f17b4cb8591ddf5f"
+      "sha256": "48c5870b07b8e046a93f621d10bf9f530775faa73aebb86f48e0afe90f4439f5"
     },
     {
       "name": "lib/modules/sb-wrl.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__ubsan_handle_cfi_check_fail_abort": "df7a4c69",
@@ -6740,12 +8028,20 @@
         "__cfi_slowpath_diag": "4411a445"
       },
       "crc_entry_count": 4,
+      "exports": [
+        "sb_wrl_clr_error",
+        "sb_wrl_error_raw_data",
+        "sb_wrl_get_vm_phm",
+        "sb_wrl_inc_error",
+        "sb_wrl_register",
+        "sb_wrl_set_vm_phm"
+      ],
       "signed": false,
-      "sha256": "427dcabe39dc2be8b1858efc9f4306b2db0d364c18a8edd0158a1ceda6d5c4d9"
+      "sha256": "c9afcacbc4e451ecdaa6fe4e387daf6c135f84df473cf62a3425511196230b49"
     },
     {
       "name": "lib/modules/scaler.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -6935,12 +8231,13 @@
         "bts_update_bw": "f980e8f7"
       },
       "crc_entry_count": 186,
+      "exports": [],
       "signed": false,
-      "sha256": "8cc0c497090f261a142dc43334bb64e9335e29b77f13914e5d154a0aff501a2f"
+      "sha256": "3cf86541e636c5394ae5d575cf78824d7b2a03ab1ce32ef296de279dbf6ef5d3"
     },
     {
       "name": "lib/modules/scsc_bt.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -7055,12 +8352,19 @@
         "mx140_file_release_conf": "6eaf83ac"
       },
       "crc_entry_count": 111,
+      "exports": [
+        "scsc_bt_audio_get_paddr_buf",
+        "scsc_bt_audio_get_rate",
+        "scsc_bt_audio_register",
+        "scsc_bt_audio_unregister",
+        "scsc_bt_get_boot_data"
+      ],
       "signed": false,
-      "sha256": "2c4bed5c182751570e47449a87aeeedd745d29f20bc76f8f862b7112d4bdcec2"
+      "sha256": "504fba07511b1726604e5ef0588d05add9a2ee7a52b28778728b5539140a3386"
     },
     {
       "name": "lib/modules/scsc_log_collection.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -7115,12 +8419,23 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 51,
+      "exports": [
+        "scsc_get_trigger_str",
+        "scsc_log_collector_is_observer",
+        "scsc_log_collector_register_client",
+        "scsc_log_collector_register_mx_cb",
+        "scsc_log_collector_schedule_collection",
+        "scsc_log_collector_unregister_client",
+        "scsc_log_collector_unregister_mx_cb",
+        "scsc_log_collector_write",
+        "scsc_log_collector_write_fapi"
+      ],
       "signed": false,
-      "sha256": "d1004551608517f78e7f08c477744c31e1a5774f10d146edfe17babe6f2eb544"
+      "sha256": "c5f7c0c5dba906d39d7d9f426bb6240af48d06e794071fd301b20207b8a06d9a"
     },
     {
       "name": "lib/modules/scsc_logring.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -7180,12 +8495,22 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 56,
+      "exports": [
+        "scsc_logring_enable",
+        "scsc_logring_register_mx_cb",
+        "scsc_logring_unregister_mx_cb",
+        "scsc_printk_bin",
+        "scsc_printk_tag",
+        "scsc_printk_tag_dev",
+        "scsc_printk_tag_dev_lvl",
+        "scsc_printk_tag_lvl"
+      ],
       "signed": false,
-      "sha256": "5c297ba7199c71b2d1de1bcec2b2b47f5a2df9faf6266e78b94b2f9212574d09"
+      "sha256": "e7ca4fe4d6c3694dcc087f4f3e22094d93a9d74c9cd44086dbaabbef23d9c86d"
     },
     {
       "name": "lib/modules/scsc_mmap.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -7233,12 +8558,13 @@
         "scsc_printk_tag": "b2990777"
       },
       "crc_entry_count": 44,
+      "exports": [],
       "signed": false,
-      "sha256": "f53d77df6c4fd2ed7b504b4ee784425577dad2dbdd140b9ee3bbefd6da4c86b3"
+      "sha256": "dcda8a0fce90f455c03005624a78f745091cd14df61390c95231b8e6050a7c13"
     },
     {
       "name": "lib/modules/scsc_mx.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -7389,12 +8715,119 @@
         "scsc_printk_tag": "b2990777"
       },
       "crc_entry_count": 147,
+      "exports": [
+        "call_wlbtd",
+        "call_wlbtd_sable",
+        "gdb_transport_register_channel_handler",
+        "gdb_transport_register_client",
+        "gdb_transport_send",
+        "gdb_transport_unregister_client",
+        "is_bug_on_enabled",
+        "mx140_exe_path",
+        "mx140_file_release_conf",
+        "mx140_file_request_conf",
+        "mx140_file_request_debug_conf",
+        "mx140_file_request_device_conf",
+        "mx140_release_file",
+        "mx140_request_file",
+        "mxlogger_register_global_observer",
+        "mxlogger_register_global_observer_class",
+        "mxlogger_unregister_global_observer",
+        "mxman_get_driver_version",
+        "mxman_get_fw_version",
+        "mxman_if_close",
+        "mxman_if_fail",
+        "mxman_if_force_panic",
+        "mxman_if_get_last_panic_rec",
+        "mxman_if_get_last_panic_rec_sz",
+        "mxman_if_get_last_panic_time",
+        "mxman_if_get_last_syserr_subsys",
+        "mxman_if_get_panic_code",
+        "mxman_if_get_state",
+        "mxman_if_get_syserr_recovery_in_progress",
+        "mxman_if_lerna_send",
+        "mxman_if_open",
+        "mxman_if_reinit_completion",
+        "mxman_if_set_last_syserr_recovery_time",
+        "mxman_if_set_syserr_recovery_in_progress",
+        "mxman_if_show_last_panic",
+        "mxman_if_subsys_active",
+        "mxman_if_subsys_in_failed_state",
+        "mxman_if_wait_for_completion_timeout",
+        "mxman_recovery_disabled",
+        "mxman_register_firmware_notifier",
+        "mxman_scan_dump_mode",
+        "mxman_unregister_firmware_notifier",
+        "mxman_wifi_kobject_ref_get",
+        "mxman_wifi_kobject_ref_put",
+        "scsc_mx_get_device",
+        "scsc_mx_get_mxlog_transport",
+        "scsc_mx_get_mxlog_transport_wpan",
+        "scsc_mx_list_services",
+        "scsc_mx_module_register_client_module",
+        "scsc_mx_module_reset",
+        "scsc_mx_module_unregister_client_module",
+        "scsc_mx_phandle_property_read_u32",
+        "scsc_mx_property_read_u32",
+        "scsc_mx_service_alloc_mboxes",
+        "scsc_mx_service_close",
+        "scsc_mx_service_get_bt_audio_abox",
+        "scsc_mx_service_get_mbox_ptr",
+        "scsc_mx_service_lock_open",
+        "scsc_mx_service_mif_addr_to_phys",
+        "scsc_mx_service_mif_addr_to_ptr",
+        "scsc_mx_service_mif_dump_registers",
+        "scsc_mx_service_mif_ptr_to_addr",
+        "scsc_mx_service_mifram_alloc",
+        "scsc_mx_service_mifram_alloc_extended",
+        "scsc_mx_service_mifram_free",
+        "scsc_mx_service_mifram_free_extended",
+        "scsc_mx_service_open",
+        "scsc_mx_service_open_boot_data",
+        "scsc_mx_service_phandle_property_read_u32",
+        "scsc_mx_service_property_read_bool",
+        "scsc_mx_service_property_read_string",
+        "scsc_mx_service_property_read_u16",
+        "scsc_mx_service_property_read_u32",
+        "scsc_mx_service_property_read_u8",
+        "scsc_mx_service_service_failed",
+        "scsc_mx_service_start",
+        "scsc_mx_service_stop",
+        "scsc_mx_service_unlock_open",
+        "scsc_service_collect_buffer",
+        "scsc_service_force_panic",
+        "scsc_service_free_mboxes",
+        "scsc_service_get_device",
+        "scsc_service_get_device_by_mx",
+        "scsc_service_get_panic_record",
+        "scsc_service_mifintrbit_alloc_fromhost",
+        "scsc_service_mifintrbit_bit_clear",
+        "scsc_service_mifintrbit_bit_mask",
+        "scsc_service_mifintrbit_bit_mask_status_get",
+        "scsc_service_mifintrbit_bit_set",
+        "scsc_service_mifintrbit_bit_unmask",
+        "scsc_service_mifintrbit_free_fromhost",
+        "scsc_service_mifintrbit_get",
+        "scsc_service_mifintrbit_register_tohost",
+        "scsc_service_mifintrbit_unregister_tohost",
+        "scsc_service_mxlogger_buff_size",
+        "scsc_service_pm_qos_add_request",
+        "scsc_service_pm_qos_remove_request",
+        "scsc_service_pm_qos_update_request",
+        "scsc_service_register_observer",
+        "scsc_service_set_affinity_cpu",
+        "scsc_service_unregister_observer",
+        "scsc_wlbtd_wait_for_sable_logging",
+        "srvman_wake_up_mxlog_thread_for_fwsnoop",
+        "wlbtd_chipset_logging",
+        "wlbtd_write_file"
+      ],
       "signed": false,
-      "sha256": "1783ccb9c7b49e0ac4500a74c4da1b64c5d6575aea315d51339c38bec530b6bb"
+      "sha256": "8f4a3cd1a8333a0e7ed99a8c30fc1d0f6d01bd5d35d2cda7c41a226e96eff196"
     },
     {
       "name": "lib/modules/scsc_platform_mif.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -7466,12 +8899,19 @@
         "scsc_printk_tag": "b2990777"
       },
       "crc_entry_count": 68,
+      "exports": [
+        "pmu_cal_progress",
+        "scsc_mif_abs_register",
+        "scsc_mif_abs_unregister",
+        "scsc_mif_mmap_register",
+        "scsc_mif_mmap_unregister"
+      ],
       "signed": false,
-      "sha256": "896e76571c1a9105aab818acd55e6232906be7c616cb21691368217a79832622"
+      "sha256": "92d779b8c332890166770dfe8a8485c17d9f0afb8f4c35e0c4aa51d29c6920fc"
     },
     {
       "name": "lib/modules/scsc_wifilogger.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -7519,12 +8959,39 @@
         "scsc_printk_tag": "b2990777"
       },
       "crc_entry_count": 44,
+      "exports": [
+        "cring_lev",
+        "is_pktfate_monitor_started",
+        "scsc_wifi_get_driver_memory_dump",
+        "scsc_wifi_get_driver_version",
+        "scsc_wifi_get_firmware_memory_dump",
+        "scsc_wifi_get_firmware_version",
+        "scsc_wifi_get_logger_supported_feature_set",
+        "scsc_wifi_get_ring_buffers_status",
+        "scsc_wifi_get_ring_data",
+        "scsc_wifi_get_rx_pkt_fates",
+        "scsc_wifi_get_tx_pkt_fates",
+        "scsc_wifi_reset_alert_handler",
+        "scsc_wifi_reset_log_handler",
+        "scsc_wifi_set_alert_handler",
+        "scsc_wifi_set_log_handler",
+        "scsc_wifi_start_logging",
+        "scsc_wifi_start_pkt_fate_monitoring",
+        "scsc_wifilogger_ring_connectivity_driver_event",
+        "scsc_wifilogger_ring_connectivity_fw_event",
+        "scsc_wifilogger_ring_pktfate_get_fates",
+        "scsc_wifilogger_ring_pktfate_log_rx_frame",
+        "scsc_wifilogger_ring_pktfate_log_tx_frame",
+        "scsc_wifilogger_ring_pktfate_new_assoc",
+        "scsc_wifilogger_ring_wakelock_action",
+        "wring_lev"
+      ],
       "signed": false,
-      "sha256": "718e6f28cb253d229427b3e141f0e4d77a36fb9a3e03c1f67d3e1bece0370209"
+      "sha256": "67c24ec0773187d1f329577d3c356cfec760831eab0c0cacbc542fb771e621fe"
     },
     {
       "name": "lib/modules/scsc_wlan.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -7879,12 +9346,13 @@
         "scsc_service_mifintrbit_bit_set": "d05ab94c"
       },
       "crc_entry_count": 351,
+      "exports": [],
       "signed": false,
-      "sha256": "a254a574e003631b1702385a95f1b3b8f2f76049ada2329648832c420a0a7314"
+      "sha256": "8716fc3e1df2c9d455f17ddc21d9a7c6b1fedcb00b5849c9700dc2a52a766dd1"
     },
     {
       "name": "lib/modules/sec-battery.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -7980,12 +9448,24 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 92,
+      "exports": [
+        "sec_bat_aging_check",
+        "sec_bat_get_battery_info",
+        "sec_bat_set_charging_current",
+        "sec_bat_set_charging_status",
+        "sec_bat_set_current_event",
+        "sec_bat_set_misc_event",
+        "sec_bat_set_threshold",
+        "sec_bat_startup_init",
+        "sec_bat_temp_misc_test",
+        "sec_bat_thermal_check"
+      ],
       "signed": false,
-      "sha256": "5b96c33ad3a74d5ec9044b7fe3213e290facd9fae371aab5796142c6dd79f1e5"
+      "sha256": "5214617bd57f5b69bf568182ec0a86279053a635164cd71fe89e9054ed955fc2"
     },
     {
       "name": "lib/modules/sec_audio_debug.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -8011,12 +9491,19 @@
         "secdbg_mode_enter_upload": "89568686"
       },
       "crc_entry_count": 22,
+      "exports": [
+        "abox_debug_string_update",
+        "check_debug_level_low",
+        "check_upload_mode_disabled",
+        "get_rmem_size_min",
+        "set_modem_event"
+      ],
       "signed": false,
-      "sha256": "945aa46426445c9f2d005bb79eb56a65efa3f572560f934b91023b344d20c800"
+      "sha256": "ab4a5cda65210bb82f238c9a5cd0ca1ecad7bf5fef11dd2d99f718f71228f2f0"
     },
     {
       "name": "lib/modules/sec_bootstat.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "kmalloc_caches": "7628175a",
@@ -8046,12 +9533,13 @@
         "strncpy": "9166fada"
       },
       "crc_entry_count": 26,
+      "exports": [],
       "signed": false,
-      "sha256": "b3f4fede0c202d57801733114cf7316f09c7544febe6583bb12503fcad477f1a"
+      "sha256": "3e759adec02af1d0e3f2a0b6973da3dcdb64c77496824eb152b4f03dfd5acdae"
     },
     {
       "name": "lib/modules/sec_cisd.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -8072,12 +9560,17 @@
         "sb_adc_get_valuef": "65e4a5e5"
       },
       "crc_entry_count": 17,
+      "exports": [
+        "sec_bat_cisd_check",
+        "sec_bat_set_cisd_state",
+        "sec_battery_cisd_init"
+      ],
       "signed": false,
-      "sha256": "a4e750109d8b2d57fed203f71ca33960201361abc946c616bc6262b13513a5d3"
+      "sha256": "7f71c4b63882ebaf53132d4675b31712862f015077eed28c852677f9969c67df"
     },
     {
       "name": "lib/modules/sec_class.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "cpu_hwcap_keys": "d14fef22",
@@ -8091,12 +9584,18 @@
         "class_find_device": "e1c4c388"
       },
       "crc_entry_count": 10,
+      "exports": [
+        "sec_dev_get_by_name",
+        "sec_device_create",
+        "sec_device_destroy",
+        "sec_device_find"
+      ],
       "signed": false,
-      "sha256": "eb199c1107fcab2f6c3ac72b406acb07a78761b00853621e9bc61a1e962e5970"
+      "sha256": "fe411dc1042e5d9a93194bb5cb78887b4c783a50bf2ae18f1ffeadecb4c5cc71"
     },
     {
       "name": "lib/modules/sec_common_fn.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -8218,12 +9717,84 @@
         "ktime_get_real_ts64": "9ec6ca96"
       },
       "crc_entry_count": 118,
+      "exports": [
+        "psecuretsp",
+        "ptsp",
+        "sec_check_secure_trusted_mode_status",
+        "sec_cmd_exit",
+        "sec_cmd_init",
+        "sec_cmd_init_without_platdata",
+        "sec_cmd_send_event_to_user",
+        "sec_cmd_send_gesture_uevent",
+        "sec_cmd_send_status_uevent",
+        "sec_cmd_set_cmd_exit",
+        "sec_cmd_set_cmd_result",
+        "sec_cmd_set_cmd_result_all",
+        "sec_cmd_set_default_result",
+        "sec_debug_tsp_command_history",
+        "sec_debug_tsp_fail_hist",
+        "sec_debug_tsp_log_msg",
+        "sec_debug_tsp_raw_data_msg",
+        "sec_delay",
+        "sec_input_check_cover_type",
+        "sec_input_check_fw_name_incell",
+        "sec_input_check_wirelesscharger_mode",
+        "sec_input_clear_common_hw_param",
+        "sec_input_cmp_ic_status",
+        "sec_input_coord_event_fill_slot",
+        "sec_input_coord_event_sync_slot",
+        "sec_input_device_register",
+        "sec_input_disable_device",
+        "sec_input_dumpkey_register",
+        "sec_input_dumpkey_unregister",
+        "sec_input_enable_device",
+        "sec_input_forced_enable_irq",
+        "sec_input_gesture_report",
+        "sec_input_get_common_hw_param",
+        "sec_input_get_fod_info",
+        "sec_input_get_lcd_id",
+        "sec_input_handler_start",
+        "sec_input_irq_disable",
+        "sec_input_irq_disable_nosync",
+        "sec_input_irq_enable",
+        "sec_input_multi_device_parse_dt",
+        "sec_input_need_ic_off",
+        "sec_input_parse_dt",
+        "sec_input_pinctrl_configure",
+        "sec_input_power",
+        "sec_input_print_info",
+        "sec_input_probe_work_remove",
+        "sec_input_proximity_report",
+        "sec_input_rawdata_buffer_alloc",
+        "sec_input_rawdata_copy_to_user",
+        "sec_input_rawdata_init",
+        "sec_input_register_vbus_notifier",
+        "sec_input_release_all_finger",
+        "sec_input_set_fod_info",
+        "sec_input_set_fod_rect",
+        "sec_input_set_grip_type",
+        "sec_input_set_temperature",
+        "sec_input_store_grip_data",
+        "sec_input_support_feature_parse_dt",
+        "sec_input_unregister_vbus_notifier",
+        "sec_tclm_parse_dt",
+        "sec_tsp_dumpkey_exit",
+        "sec_tsp_dumpkey_init",
+        "sec_tsp_log_fix",
+        "sec_tsp_log_init",
+        "sec_tsp_raw_data_clear",
+        "sec_tsp_sponge_log",
+        "stui_tsp_enter",
+        "stui_tsp_exit",
+        "stui_tsp_init",
+        "stui_tsp_type"
+      ],
       "signed": false,
-      "sha256": "aebc9178b4c584248e3aa1731ec70f69ab97e2dfcf442744ac6694beee636254"
+      "sha256": "90277112201bdf24a641a093eab7e7078c07b22d728840c833e91debd2f93a9b"
     },
     {
       "name": "lib/modules/sec_crash_key.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__ubsan_handle_cfi_check_fail_abort": "df7a4c69",
@@ -8234,12 +9805,13 @@
         "secdbg_mode_enter_upload": "89568686"
       },
       "crc_entry_count": 7,
+      "exports": [],
       "signed": false,
-      "sha256": "f15952535196bbff7815208be493f20bad843247cb852800ecd877ed83b4618c"
+      "sha256": "3549318b0afafe3c1ec733d23eb146f96201699b0758119f7872c66fef1c9ada"
     },
     {
       "name": "lib/modules/sec_crash_key_user.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__ubsan_handle_cfi_check_fail_abort": "df7a4c69",
@@ -8253,12 +9825,13 @@
         "secdbg_mode_enter_upload": "89568686"
       },
       "crc_entry_count": 10,
+      "exports": [],
       "signed": false,
-      "sha256": "bde950a077560cd2b2fd983e624ee056cd99662a8c3a23b2224e2f36c331f251"
+      "sha256": "703c03be1e43a1f6b8e1b2b93fd4bf3144b78dc1e7d2db8dc8bf557f3caa87a3"
     },
     {
       "name": "lib/modules/sec_debug.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -8306,12 +9879,13 @@
         "atomic_notifier_chain_register": "2b9997fb"
       },
       "crc_entry_count": 44,
+      "exports": [],
       "signed": false,
-      "sha256": "e80f6d32f4702ee02e6dcc19cad28556dcf58000f25b36c602cd429ff0d99733"
+      "sha256": "271861c0bf510f45c7ac10ded5be87968664170eba20b32a986bcfd5f7c1b80e"
     },
     {
       "name": "lib/modules/sec_debug_base_early.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -8369,12 +9943,22 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 54,
+      "exports": [
+        "secdbg_base_get_buf_base",
+        "secdbg_base_get_buf_size",
+        "secdbg_base_get_debug_base",
+        "secdbg_base_get_end_addr",
+        "secdbg_base_get_kcnst_base",
+        "secdbg_base_get_ncva",
+        "secdbg_base_get_wdd_info",
+        "secdbg_base_set_info_hard_lockup"
+      ],
       "signed": false,
-      "sha256": "a3e12014d1c1b16ef0b9d05fe77c541747893d49a6c7782dc9da27367d40ab28"
+      "sha256": "c34a066fcb03aa915dba6632f382b6b0d3442f244d2d9f91c5d2ec1ec3766691"
     },
     {
       "name": "lib/modules/sec_debug_dprm.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -8391,12 +9975,13 @@
         "argv_split": "7380dffa"
       },
       "crc_entry_count": 13,
+      "exports": [],
       "signed": false,
-      "sha256": "bd71ffbec9a855736244b4ec27549789ae1a8a4454a4064174e2bc1b215b9382"
+      "sha256": "cd688c6e3303ccb9f6dd7b6bcbdfa6115f9bc85657a1ab4346cb3be6746f859f"
     },
     {
       "name": "lib/modules/sec_debug_dprt.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -8429,12 +10014,15 @@
         "of_property_read_string": "b92ec4be"
       },
       "crc_entry_count": 29,
+      "exports": [
+        "secdbg_part_init_bdev_path"
+      ],
       "signed": false,
-      "sha256": "aa68d82dc4e014d64f1d32875f8055ec83ed85758a1d8308464311b503f832cf"
+      "sha256": "ad70641537792ff3a48a394e2f57ce4fc91016f34e5653e1469e7d33dfb95967"
     },
     {
       "name": "lib/modules/sec_debug_dtask.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -8454,12 +10042,13 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 16,
+      "exports": [],
       "signed": false,
-      "sha256": "a5a7a7fb7dd9e1cbb2e231e3e99e53f5cfef3c11545d4cf76befe04d9cb1a856"
+      "sha256": "ee2abc98c8dcbb597ad16f24a79522ad569b957b347748fae8baefdecc97bba8"
     },
     {
       "name": "lib/modules/sec_debug_extra_info.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -8515,12 +10104,45 @@
         "strstr": "1e6d26a8"
       },
       "crc_entry_count": 52,
+      "exports": [
+        "get_bk_item_val",
+        "get_bk_item_val_as_string",
+        "secdbg_exin_get_extra_info_A",
+        "secdbg_exin_get_extra_info_B",
+        "secdbg_exin_get_extra_info_C",
+        "secdbg_exin_get_extra_info_F",
+        "secdbg_exin_get_extra_info_M",
+        "secdbg_exin_get_extra_info_T",
+        "secdbg_exin_get_unfz",
+        "secdbg_exin_set_asv",
+        "secdbg_exin_set_aud",
+        "secdbg_exin_set_batt",
+        "secdbg_exin_set_busmon",
+        "secdbg_exin_set_decon",
+        "secdbg_exin_set_epd",
+        "secdbg_exin_set_finish",
+        "secdbg_exin_set_hardlockup_data",
+        "secdbg_exin_set_hardlockup_ehld",
+        "secdbg_exin_set_hardlockup_freq",
+        "secdbg_exin_set_hardlockup_type",
+        "secdbg_exin_set_hwid",
+        "secdbg_exin_set_ids",
+        "secdbg_exin_set_main_ocp",
+        "secdbg_exin_set_mfc_error",
+        "secdbg_exin_set_panic",
+        "secdbg_exin_set_smpl",
+        "secdbg_exin_set_sub_ocp",
+        "secdbg_exin_set_sysmmu",
+        "secdbg_exin_set_ufs",
+        "secdbg_exin_set_unfz",
+        "simulate_extra_info_force_error"
+      ],
       "signed": false,
-      "sha256": "4256bcdcc5221192c52f777c74592e6a8ba1d8f54aed5278ac7294478f8f6fad"
+      "sha256": "24371401ce5558181253da6324222ebdc363f882ec51de22ce41af103eb0cdd5"
     },
     {
       "name": "lib/modules/sec_debug_hardlockup_info.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -8564,12 +10186,13 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 40,
+      "exports": [],
       "signed": false,
-      "sha256": "6fdbbdd322f59734bb2e73cac53ac2c89ef7a2160fb46558c05a8cab16e3f617"
+      "sha256": "69b0174962e187db94cf69e2858a14cae1af22c86794c6d3282b287308bc1dd3"
     },
     {
       "name": "lib/modules/sec_debug_hw_param.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "param_ops_charp": "81f70052",
@@ -8589,12 +10212,13 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 16,
+      "exports": [],
       "signed": false,
-      "sha256": "e89b0aafadafc2aa6c50be6dd6c5231296440a2397c84375e567587bd2ed779b"
+      "sha256": "2de2c99c4a581d37db4bb5c105fcc57994737d70c6d9389fc1cc3dd102339d96"
     },
     {
       "name": "lib/modules/sec_debug_mode.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "param_ops_int": "c3db91e3",
@@ -8603,12 +10227,15 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 5,
+      "exports": [
+        "secdbg_mode_enter_upload"
+      ],
       "signed": false,
-      "sha256": "3730858b7642dcfa2882c5b2ab34978dd79e6e6fa871047372b2aaa4f637284c"
+      "sha256": "110cb31b40b33d63f017e6bd0e5daa6d3436d2fda0f358c74172d5b2b6d0022d"
     },
     {
       "name": "lib/modules/sec_debug_reset_reason.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -8631,12 +10258,13 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 19,
+      "exports": [],
       "signed": false,
-      "sha256": "4db9ea22b66c29547fedb6435562e307ad7b44b1fad57965d7bf094a61a111b4"
+      "sha256": "53e12946357289c0582f88d133bbdd6b9e81b4d50d9acb1981319eb9c4b5b153"
     },
     {
       "name": "lib/modules/sec_debug_sched_info.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -8675,12 +10303,13 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 35,
+      "exports": [],
       "signed": false,
-      "sha256": "b9f9b8104b0b23aa30027246dab0c02968a3736cad9bc3c74f893bd03e80c81c"
+      "sha256": "9a96d0f5c2ef248888a80d76bb6446b73e7ac3441d4651e85b66d4457ec5a803"
     },
     {
       "name": "lib/modules/sec_debug_sched_report.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -8719,12 +10348,13 @@
         "scnprintf": "96848186"
       },
       "crc_entry_count": 35,
+      "exports": [],
       "signed": false,
-      "sha256": "494a10214398f09a7e81b643b745bd15ac0a19bef8b74e635e886a3f4ca5decc"
+      "sha256": "88fb9120a273784d739897c4477d8d668514b90f3729c7991debb989f7ebffc1"
     },
     {
       "name": "lib/modules/sec_debug_slab_info.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -8742,12 +10372,13 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 14,
+      "exports": [],
       "signed": false,
-      "sha256": "da4973940dc4e8817c5ac9283db7d9b1417e5a7c2378e9e9862cc96d5ce289c2"
+      "sha256": "52e5da8c970f02558532de99dc5b35b50db796eb0674a615e890f45119521189"
     },
     {
       "name": "lib/modules/sec_debug_softdog.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "init_task": "c2b4f3d9",
@@ -8758,12 +10389,15 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 7,
+      "exports": [
+        "secdbg_softdog_show_info"
+      ],
       "signed": false,
-      "sha256": "ffd32408787664cb24080a376848900a19f5bd81a3810ac5242ee75c2e35717c"
+      "sha256": "6f8efafb9b1ba47fb165a39c2ce2ca2051f075e0313086800fe55d293126180b"
     },
     {
       "name": "lib/modules/sec_debug_stacktrace.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -8776,12 +10410,15 @@
         "stack_trace_save": "6bd1aa56"
       },
       "crc_entry_count": 9,
+      "exports": [
+        "secdbg_stra_show_callstack_auto"
+      ],
       "signed": false,
-      "sha256": "f93bfbc09579985f679139d5fe7374d0e2d3e7a66c56d0211fe658bf23592c05"
+      "sha256": "4ea3cdffaf1d1d3f137ca385507c6da34ef6b7a7918f63346d89d08754bf0a53"
     },
     {
       "name": "lib/modules/sec_debug_test.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -8882,12 +10519,13 @@
         "kthread_should_stop": "b3f7646e"
       },
       "crc_entry_count": 97,
+      "exports": [],
       "signed": false,
-      "sha256": "12fe40e69fadd74eb08d4d0c17903b2fad6bf972393dc43417096634b7e8a2f8"
+      "sha256": "691d2c0cc393cbec0697feb07bbf12318242b215cd76ade7454e79f1e128456c"
     },
     {
       "name": "lib/modules/sec_debug_wdd_info.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "cpu_number": "7a2af7b4",
@@ -8900,12 +10538,13 @@
         "secdbg_base_get_wdd_info": "ae11d369"
       },
       "crc_entry_count": 9,
+      "exports": [],
       "signed": false,
-      "sha256": "039919b7b14e071a953b104f31048b8331219f414d93b05046ba4086f22a86f6"
+      "sha256": "307581885d171c044b8679b1ffdf15ffdfe6746b52d0a0b4fd8097eb453d5340"
     },
     {
       "name": "lib/modules/sec_hard_reset_hook.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -8932,12 +10571,15 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 23,
+      "exports": [
+        "hard_reset_delay"
+      ],
       "signed": false,
-      "sha256": "f7f3c66a7d13793a37a798d72ca70e4f1c9922f2414b61f5082a40587cf5e301"
+      "sha256": "60aba58167a161252bac5df09ea9a0b151a74f9747c465d512625c0744b2e41d"
     },
     {
       "name": "lib/modules/sec_key_notifier.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -8960,12 +10602,16 @@
         "atomic_notifier_chain_register": "2b9997fb"
       },
       "crc_entry_count": 19,
+      "exports": [
+        "sec_kn_register_notifier",
+        "sec_kn_unregister_notifier"
+      ],
       "signed": false,
-      "sha256": "11231241d118404a1e28e8d1d146138fa30736a5212859a68266b14080c9488b"
+      "sha256": "46a135b60372c126eec8f4da4706615220d63595860ce381a8d67bdba7fc3fc6"
     },
     {
       "name": "lib/modules/sec_panel_notifier_v2.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__ubsan_handle_cfi_check_fail_abort": "df7a4c69",
@@ -8975,12 +10621,17 @@
         "blocking_notifier_chain_register": "bb0c86a5"
       },
       "crc_entry_count": 6,
+      "exports": [
+        "panel_notifier_call_chain",
+        "panel_notifier_register",
+        "panel_notifier_unregister"
+      ],
       "signed": false,
-      "sha256": "5512004b37d91cd441bcdcc9ad3b8122dd3321fe2264df432c94d81edcc6fadc"
+      "sha256": "a83101fdf72f409799f65ba383611c182ac9bd0da7b011d267ca8802cea074e1"
     },
     {
       "name": "lib/modules/sec_pm_debug.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -9008,12 +10659,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 24,
+      "exports": [],
       "signed": false,
-      "sha256": "4489e705680417406c44b1a13355361c3e4b6acc922b285d476f44b073cb2950"
+      "sha256": "71d1d477818a45a0c20a514529413c9d27bdce4245951bfcb8ffd52dfdf9ac15"
     },
     {
       "name": "lib/modules/sec_reboot.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -9054,12 +10706,16 @@
         "regmap_read": "46ba3fc4"
       },
       "crc_entry_count": 37,
+      "exports": [
+        "sec_power_off_notifier_list",
+        "sec_set_reboot_magic"
+      ],
       "signed": false,
-      "sha256": "cad591f9cca3a7a5fa72f320ac56756c1ca3c8674676da536c218f37303a7992"
+      "sha256": "fb49468ce5ec469f01b280fddfe1b4202a6e69afe3ad1198a9c62afc5bdedcf0"
     },
     {
       "name": "lib/modules/sec_thermistor.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -9086,12 +10742,13 @@
         "iio_read_channel_processed": "1a248a4f"
       },
       "crc_entry_count": 23,
+      "exports": [],
       "signed": false,
-      "sha256": "67c1f8661d47cc2d3ebce11ae43d89d770d8b0323543857bb0c96535a6038014"
+      "sha256": "8f0848b717ec56b9f8432277471a8d2207555f1026019f0740497d00c42b1af8"
     },
     {
       "name": "lib/modules/snd-soc-aud9001-dump.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -9123,12 +10780,13 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 28,
+      "exports": [],
       "signed": false,
-      "sha256": "c7b982c03a2178a278e876f964ce20a7f8343c11e52b4ddd7702f24f7af40609"
+      "sha256": "b857b25b819bf5ec74754a82432e0490a2e0f072376b08263cb2f97c060d8a96"
     },
     {
       "name": "lib/modules/snd-soc-aud9001.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -9188,12 +10846,18 @@
         "exynos_acpm_read_reg": "d303144e"
       },
       "crc_entry_count": 56,
+      "exports": [
+        "aud9001x_adc_digital_mute",
+        "aud9001x_pmic_read_reg",
+        "aud9001x_pmic_update_reg",
+        "aud9001x_pmic_write_reg"
+      ],
       "signed": false,
-      "sha256": "8b9852c9ca22e175a959672b0d1cda5c556baa9f925995bd68231284ecdf9f6d"
+      "sha256": "f87034b87c733e21ac659961456157be0d905152ccb0c929c25184d1262a80ab"
     },
     {
       "name": "lib/modules/snd-soc-s3c-dma.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__ubsan_handle_cfi_check_fail_abort": "df7a4c69",
@@ -9202,12 +10866,15 @@
         "snd_dmaengine_pcm_prepare_slave_config": "2ee8d95e"
       },
       "crc_entry_count": 5,
+      "exports": [
+        "samsung_asoc_dma_platform_register"
+      ],
       "signed": false,
-      "sha256": "12c9ef82c1d3ffa1a6a12b46b11872a9cb72fdabece1749f7cc0e045379b8162"
+      "sha256": "0827593766ebe055bf8ce6142d063c0d648c0cee3683a23fcee20a6a0e962a76"
     },
     {
       "name": "lib/modules/snd-soc-samsung-abox-gic.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -9250,12 +10917,23 @@
         "_raw_spin_lock_irqsave": "34db050b"
       },
       "crc_entry_count": 39,
+      "exports": [
+        "abox_gic_disable_irq",
+        "abox_gic_enable",
+        "abox_gic_enable_irq",
+        "abox_gic_generate_interrupt",
+        "abox_gic_init_gic",
+        "abox_gic_register_irq_handler",
+        "abox_gic_target",
+        "abox_gic_unregister_irq_handler",
+        "abox_gicd_dump"
+      ],
       "signed": false,
-      "sha256": "b11337d95ac30fb48ed3e350d65d92b4e05cdacb8b643d8fe705c53cacd13c47"
+      "sha256": "b9fa244356d7e8457a2971bf3462e4c7a6fe8094d25e775b3470129bfb7a52ac"
     },
     {
       "name": "lib/modules/snd-soc-samsung-abox.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -9584,12 +11262,45 @@
         "regmap_multi_reg_write": "4674f07d"
       },
       "crc_entry_count": 325,
+      "exports": [
+        "abox_enable_mclk",
+        "abox_get_call_state",
+        "abox_get_requiring_aud_freq_in_khz",
+        "abox_get_requiring_int_freq_in_khz",
+        "abox_get_requiring_mif_freq_in_khz",
+        "abox_get_routing_path",
+        "abox_hw_params_fixup_helper",
+        "abox_iommu_map",
+        "abox_iommu_map_cache",
+        "abox_iommu_map_sg",
+        "abox_iommu_unmap",
+        "abox_iova_to_phys",
+        "abox_iova_to_virt",
+        "abox_is_on",
+        "abox_log_drain_all",
+        "abox_log_flush_all",
+        "abox_log_register_buffer",
+        "abox_log_schedule_flush_all",
+        "abox_notify_modem_event",
+        "abox_read_sysreg",
+        "abox_register_ipc_handler",
+        "abox_release_power",
+        "abox_request_dram_on",
+        "abox_request_ipc",
+        "abox_request_power",
+        "abox_set_profiling",
+        "abox_synchronize_power",
+        "abox_wait_boot_timeout",
+        "abox_write_sysreg",
+        "get_last_abox_log",
+        "register_abox_call_event_notifier"
+      ],
       "signed": false,
-      "sha256": "776f270eacaad4686023a2eefb37c8bac2227efdacd21bcd1f7c66cd0d6514df"
+      "sha256": "917613933ebd50bf12db14b0bdd927a8dd1c054822681f024475a01cf91da2a2"
     },
     {
       "name": "lib/modules/snd-soc-samsung-vts-mailbox.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -9633,12 +11344,25 @@
         "irq_domain_xlate_onetwocell": "cb6c8484"
       },
       "crc_entry_count": 40,
+      "exports": [
+        "mailbox_generate_interrupt",
+        "mailbox_read_shared_register",
+        "mailbox_update_vts_is_on",
+        "mailbox_write_shared_register",
+        "vts_irq_alloc_domain_generic_chips",
+        "vts_irq_gc_ack_set_bit",
+        "vts_irq_gc_mask_clr_bit",
+        "vts_irq_gc_mask_set_bit",
+        "vts_irq_generic_chip_ops",
+        "vts_irq_get_domain_generic_chip",
+        "vts_irq_remove_generic_chip"
+      ],
       "signed": false,
-      "sha256": "6fed816044303b6374a10e201ab9fcf6b429f40f7f7a00143a009ef1e5857db0"
+      "sha256": "2840857369c94588134d0960af6560b109e66c41fe7ef1f09c5cfce27cc7c94b"
     },
     {
       "name": "lib/modules/snd-soc-samsung-vts.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -9799,12 +11523,34 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 157,
+      "exports": [
+        "vts_acquire_sram",
+        "vts_bargein_call_notifier",
+        "vts_chk_dmic_clk_mode",
+        "vts_clear_sram",
+        "vts_hw_params_fixup_helper",
+        "vts_is_on",
+        "vts_is_running",
+        "vts_log_flush",
+        "vts_log_schedule_flush",
+        "vts_pad_retention",
+        "vts_port_cfg",
+        "vts_register_dma",
+        "vts_register_log_buffer",
+        "vts_release_sram",
+        "vts_request_dram_on",
+        "vts_set_clk_src",
+        "vts_set_dmicctrl",
+        "vts_set_sel_pad",
+        "vts_start_ipc_transaction",
+        "vts_start_runtime_resume"
+      ],
       "signed": false,
-      "sha256": "843b261d0b6b9386188e4e837a08159a83176551dd3f57fc71fffee6968a07fa"
+      "sha256": "a262fc010fb2f4d56dff0b94cdde65abaedaed343ae3906f8fc6dd24cf02db5e"
     },
     {
       "name": "lib/modules/softdog.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "system_wq": "2d3385d3",
@@ -9835,12 +11581,13 @@
         "watchdog_init_timeout": "6c226dae"
       },
       "crc_entry_count": 27,
+      "exports": [],
       "signed": false,
-      "sha256": "453c9bf929d05da835b66411749348f6e2cb447f0b57bd01426db83ff9cd8bc8"
+      "sha256": "9bd978987a85c11237264e67e1b0f6d2aa559285102b90519f798a53e7eca5a8"
     },
     {
       "name": "lib/modules/spi-s3c64xx.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -9929,12 +11676,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 85,
+      "exports": [],
       "signed": false,
-      "sha256": "6dab321b6840e9d104a9395273eac066f4d10eee65d251c8c66445974aafe2b7"
+      "sha256": "e54a847ca8d35faf381fa06a578420e9d5e9154bedb15391dc5c242357412f31"
     },
     {
       "name": "lib/modules/spidev.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -9981,12 +11729,13 @@
         "device_property_match_string": "f29157bc"
       },
       "crc_entry_count": 43,
+      "exports": [],
       "signed": false,
-      "sha256": "96c72c007be46365df96375d0dd8f4a75cf4ee97283237bf1f9839c02eb7b113"
+      "sha256": "307fe6a9802ab8c6ba75fc41d23fed5c98b588a1b877f5e719379f1d877c9d39"
     },
     {
       "name": "lib/modules/ssg.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -10061,12 +11810,13 @@
         "elv_register": "d5a30cb2"
       },
       "crc_entry_count": 71,
+      "exports": [],
       "signed": false,
-      "sha256": "503d2f5d6814085ebdceab38dd213bf8ea093c41e25d7e718cef61da6759340f"
+      "sha256": "fed00e0b1047f33417a52c688482590a91251d6779c2272bf88453491467ec34"
     },
     {
       "name": "lib/modules/switch_class.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -10089,12 +11839,17 @@
         "get_zeroed_page": "f09b5d9a"
       },
       "crc_entry_count": 19,
+      "exports": [
+        "switch_dev_register",
+        "switch_dev_unregister",
+        "switch_set_state"
+      ],
       "signed": false,
-      "sha256": "b312864e9129ab45b65a54c21f15f5bda1613a4bdc0e1424ed129d7a40f3d43f"
+      "sha256": "9e2544c01edb4da5d5b6531fdf756449a2b9478b5c02b9dddb32525a26692376"
     },
     {
       "name": "lib/modules/sysevent.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -10175,12 +11930,28 @@
         "bus_find_device": "5bd4d533"
       },
       "crc_entry_count": 77,
+      "exports": [
+        "find_sysevent_device",
+        "sysevent_bus_type",
+        "sysevent_crashed",
+        "sysevent_default_online",
+        "sysevent_get",
+        "sysevent_get_restart_level",
+        "sysevent_get_with_fwname",
+        "sysevent_put",
+        "sysevent_register",
+        "sysevent_restart",
+        "sysevent_restart_dev",
+        "sysevent_set_crash_status",
+        "sysevent_set_fwname",
+        "sysevent_unregister"
+      ],
       "signed": false,
-      "sha256": "abdc4b4c603e1ee86fc1238d9226e0e65459821a01623b7d877d6c08859def88"
+      "sha256": "7af39d1916b674610b7e67a1c54303eb272942fcd6b163edc83a969a3cf8cd01"
     },
     {
       "name": "lib/modules/sysevent_notif.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "kmalloc_caches": "7628175a",
@@ -10200,12 +11971,22 @@
         "srcu_notifier_chain_register": "4c1feec0"
       },
       "crc_entry_count": 16,
+      "exports": [
+        "send_early_notifications",
+        "sysevent_get_early_notif_info",
+        "sysevent_notif_add_sysevent",
+        "sysevent_notif_queue_notification",
+        "sysevent_notif_register_notifier",
+        "sysevent_notif_unregister_notifier",
+        "sysevent_register_early_notifier",
+        "sysevent_unregister_early_notifier"
+      ],
       "signed": false,
-      "sha256": "54da16e69cd037a8d9eab65ccc86f1cd6d6dfcc65ce7e93f1365752590572459"
+      "sha256": "9a6371e4d8e0043ec8940de780f6e1c87fae47ba978890e4a93b19313ecf11d4"
     },
     {
       "name": "lib/modules/sysfs_battery.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -10225,12 +12006,13 @@
         "sb_sysfs_add_attrs": "35f0a9e3"
       },
       "crc_entry_count": 16,
+      "exports": [],
       "signed": false,
-      "sha256": "fa6a8db2c82758dd3fc78053259bdb8272e157da13ba3de0ee7ebf38e496df5b"
+      "sha256": "d0321af94b351fcd14d47c1c4aaf8d5b1b20df2f0673e4f17f2f0f83ebd4b10a"
     },
     {
       "name": "lib/modules/sysfs_device.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -10262,12 +12044,13 @@
         "sb_sysfs_add_attrs": "35f0a9e3"
       },
       "crc_entry_count": 28,
+      "exports": [],
       "signed": false,
-      "sha256": "9977610e2f0c99e23bed7730bbd96e6020e536856acd119062422367b92b766c"
+      "sha256": "ef6c3a011c3216c4aaa676d9bf53a071e48a874a9ccf00c1a013eb000954c362"
     },
     {
       "name": "lib/modules/sysfs_event.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -10293,12 +12076,13 @@
         "sb_sysfs_add_attrs": "35f0a9e3"
       },
       "crc_entry_count": 22,
+      "exports": [],
       "signed": false,
-      "sha256": "02e8a6f82c2caeb45d48eb6e6d5714807b1ef79331fffb416cc38edd98f86a05"
+      "sha256": "0e372b8327d27667dfa6273648e7ea0e08662c5753bbb7b181ea56a5eb13a7b9"
     },
     {
       "name": "lib/modules/sysfs_fota.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -10326,12 +12110,13 @@
         "sb_sysfs_add_attrs": "35f0a9e3"
       },
       "crc_entry_count": 24,
+      "exports": [],
       "signed": false,
-      "sha256": "cc0e508d34108b5d0c6c8b83ef377979ff3adcf77629ca7c22500c67ba2912b5"
+      "sha256": "961c4010010b1b660f509efd7f80c980cd12c65439022ea232a016712444e67b"
     },
     {
       "name": "lib/modules/tzdev.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -10458,12 +12243,26 @@
         "__ubsan_handle_cfi_check_fail_abort": "df7a4c69"
       },
       "crc_entry_count": 123,
+      "exports": [
+        "TEECS_OpenSession",
+        "TEEC_AllocateSharedMemory",
+        "TEEC_CloseSession",
+        "TEEC_FinalizeContext",
+        "TEEC_InitializeContext",
+        "TEEC_InvokeCommand",
+        "TEEC_OpenSession",
+        "TEEC_RegisterSharedMemory",
+        "TEEC_ReleaseSharedMemory",
+        "TEEC_RequestCancellation",
+        "tzdev_is_up",
+        "tzirs_smc"
+      ],
       "signed": false,
-      "sha256": "345296d6ea8f6dcb5cb2ca421f36a7f9c0b57a1b34840e554df2d9d219809b24"
+      "sha256": "2cd0c6e8594e6fdcc7599b079b10d22c15c7cc46801ab9085486257a534de96c"
     },
     {
       "name": "lib/modules/uart_sel.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "switch_device": "d5b24ef0",
@@ -10482,12 +12281,13 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 15,
+      "exports": [],
       "signed": false,
-      "sha256": "868d481475f769898947bead997306a7d7adc0a49160b507567bea0f29a43ff7"
+      "sha256": "d183e9a5f90bdb273ed0fc8112369218e0d060def5e23f528ab0b25e3cd6a956"
     },
     {
       "name": "lib/modules/usb_f_dm.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "cpu_hwcap_keys": "d14fef22",
@@ -10521,12 +12321,18 @@
         "usb_string_id": "f379441d"
       },
       "crc_entry_count": 30,
+      "exports": [
+        "alloc_inst_dm",
+        "function_alloc_dm",
+        "init_dm_direct_path",
+        "usb_dm_request"
+      ],
       "signed": false,
-      "sha256": "b754231b46d034053a10e7b6e925fce540e161523d2c487aecde7faf1a9002c4"
+      "sha256": "cc0e26a3be72dbca070554de90929d547aa610a61cc1b4af2968135114b836f1"
     },
     {
       "name": "lib/modules/usb_f_dm1.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "kmalloc_caches": "7628175a",
@@ -10551,12 +12357,16 @@
         "usb_string_id": "f379441d"
       },
       "crc_entry_count": 21,
+      "exports": [
+        "alloc_inst_dm1",
+        "function_alloc_dm1"
+      ],
       "signed": false,
-      "sha256": "2c45f690ba9a3c6dce6a0cce3992d71dc52c85983a4cc542aba8e0ad3a193fb0"
+      "sha256": "907b12c2b3af2a16757677871684c0f8cd0a4283eaab6f02b628ffb7085c0f6a"
     },
     {
       "name": "lib/modules/usb_notifier.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -10588,12 +12398,13 @@
         "__platform_driver_register": "7926ec93"
       },
       "crc_entry_count": 28,
+      "exports": [],
       "signed": false,
-      "sha256": "c6643a2c24c1c2f01b198938c70b0fc0b29eb1fabd54cb12db4ac49faa7a7eec"
+      "sha256": "e3e009370b666c4cab8102c03ecf207c22f412fbc80fe0fcccd7f7557e1ad372"
     },
     {
       "name": "lib/modules/usb_notify_layer.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -10683,12 +12494,51 @@
         "kthread_create_on_node": "283de553"
       },
       "crc_entry_count": 86,
+      "exports": [
+        "event_string",
+        "find_get_booster",
+        "get_booster",
+        "get_cable_type",
+        "get_con_dev_max_speed",
+        "get_notify_data",
+        "get_otg_notify",
+        "get_typec_status",
+        "get_usb_mode",
+        "is_blocked",
+        "is_known_usbaudio",
+        "is_snkdfp_usb_device_connected",
+        "is_usb_host",
+        "put_otg_notify",
+        "register_booster",
+        "register_ovc_func",
+        "register_usbdev_notify",
+        "send_otg_notify",
+        "send_usb_audio_uevent",
+        "send_usb_certi_uevent",
+        "send_usb_err_uevent",
+        "send_usb_itracker_uevent",
+        "send_usb_mdm_uevent",
+        "send_usb_notify_uevent",
+        "set_con_dev_max_speed",
+        "set_notify_data",
+        "set_otg_notify",
+        "set_usb_audio_cardnum",
+        "status_string",
+        "unregister_usbdev_notify",
+        "usb_check_whitelist_for_mdm",
+        "usb_notify_class_exit",
+        "usb_notify_class_init",
+        "usb_notify_dev_register",
+        "usb_notify_dev_uevent",
+        "usb_notify_dev_unregister",
+        "usb_otg_restart_accessory"
+      ],
       "signed": false,
-      "sha256": "3f56b79f7825a63b8a125089b48d5d88da7310288d7a042f65e875f03c3caf39"
+      "sha256": "198856d970949981b23394e879b89fba9c11eba932cdeb8f01d71b467851da3c"
     },
     {
       "name": "lib/modules/usdm-panel-oled-common.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -10724,12 +12574,21 @@
         "panel_function_insert_array": "39b17367"
       },
       "crc_entry_count": 32,
+      "exports": [
+        "oled_dump_show_expects",
+        "oled_function_table",
+        "oled_maptbl_copy_default",
+        "oled_maptbl_getidx_default",
+        "oled_maptbl_init_default",
+        "oled_property_array",
+        "oled_property_array_size"
+      ],
       "signed": false,
-      "sha256": "f6c361f2db860687815364a56dc7e158ca82f4e2e3cdd0aeb84921d052aae921"
+      "sha256": "b85fc9d1aa2c7bdb4b196b34d6938e064ad62c9d5e043b5fe3bcc89fa20a97b8"
     },
     {
       "name": "lib/modules/xhci-exynos.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "__stack_chk_fail": "c2c193d2",
@@ -10812,12 +12671,16 @@
         "_printk": "92997ed8"
       },
       "crc_entry_count": 79,
+      "exports": [
+        "xhci_exynos_inform_dp_use",
+        "xhci_exynos_port_power_set"
+      ],
       "signed": false,
-      "sha256": "469181d9cebc8e8b9d84c392c04e259e0b1ffb2ec557906645b697c424a3a25c"
+      "sha256": "8fc79c257fcd1b8f5fb709380b75ab2b74541147e6bcf11cb755365750087770"
     },
     {
       "name": "lib/modules/zinitix_ts.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memset": "dcb764ad",
@@ -10932,12 +12795,13 @@
         "irq_to_desc": "54cf8548"
       },
       "crc_entry_count": 111,
+      "exports": [],
       "signed": false,
-      "sha256": "b5f62e3d257453c76630b8da805dd8bb58f301023770b36727fccf26bf23a1eb"
+      "sha256": "3626890ea1bc5da33996d7604d30274c1a9a577425229920035bef78369ff831"
     },
     {
       "name": "lib/modules/zram.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -11043,12 +12907,13 @@
         "strcmp": "e2d5255a"
       },
       "crc_entry_count": 102,
+      "exports": [],
       "signed": false,
-      "sha256": "8b6e9e8ff56a26e975e5eff3ce1ba31b8d83c89c25f86ff4a8050bbfcb37f57d"
+      "sha256": "a276fe3ff5c5f6dbd6d5c60deaec83557a4cd6fc93574c59d4475369746d3d24"
     },
     {
       "name": "lib/modules/zsmalloc.ko",
-      "vermagic": "5.15.180-33003255-abR940XXS2CZF5 SMP preempt mod_unload modversions aarch64",
+      "vermagic": "5.15.180-33003255-abR960XXS2CZF5 SMP preempt mod_unload modversions aarch64",
       "crc_entries": {
         "module_layout": "f1959a3c",
         "memcpy": "4829a47e",
@@ -11112,9 +12977,21 @@
         "preempt_schedule": "43b0c9c3"
       },
       "crc_entry_count": 60,
+      "exports": [
+        "zs_compact",
+        "zs_create_pool",
+        "zs_destroy_pool",
+        "zs_free",
+        "zs_get_total_pages",
+        "zs_huge_class_size",
+        "zs_malloc",
+        "zs_map_object",
+        "zs_pool_stats",
+        "zs_unmap_object"
+      ],
       "signed": false,
-      "sha256": "53f50051be51b7c5815b61372f19ef9082fed7e588db6b1206b0fe645f1bf6c7"
+      "sha256": "dcacea211a7b3a372f4317aa4a30765db47522434db75f7da88888007a6560bc"
     }
   ],
-  "scope": "176 modules extracted from the audited SM-R940 vendor_boot ramdisk; vendor_dlkm/system_dlkm and live module loading are outside this baseline."
+  "scope": "176 modules extracted from the SM-R960 R960XXS2CZF5 vendor_boot ramdisk; vendor_dlkm/system_dlkm and live module loading are outside this baseline."
 }
